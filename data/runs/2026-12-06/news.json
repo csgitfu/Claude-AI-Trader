@@ -1,0 +1,585 @@
+{
+  "market": [
+    {
+      "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
+      "publisher": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+    },
+    {
+      "title": "Stock market today: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower as OpenAI report revives AI fears - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5"
+    },
+    {
+      "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off - CNBC",
+      "publisher": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5"
+    },
+    {
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Stocks - WSJ",
+      "publisher": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRDhkR2lXN0tXVWgwNU0yLUVxbDhLNFlTZzl1U3d1TndaUnJ3Q2I1T2o5N193Uk1VNS0wQ2pYS20wSlZxRDJQVzFwTU9GMXFqTWxQZkhUSGU4aG9USDNwVUJGNWtkSGZrMGl0czFoOUg2SFhwNUFVVXNybmFuLU0?oc=5"
+    },
+    {
+      "title": "23-hour-per-day stock trading starts tomorrow - Morning Brew",
+      "publisher": "Morning Brew",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeldmamxpcUhySWFRS1NEaWh5WWRlQ2p3QjFEZmE3NjU4OWF5eTBQamxPS2IyUGI5MTNGMzlVMmV6cGl5cjcxMWxUd0Y3bEFHaXB5RFRHaGFEc1hTbEltVmh6UWJaZ1hoMmtFLTNBOGtKZTFPQ3EyTlgweXBhRHF3ZUk1REdUOXdF?oc=5"
+    },
+    {
+      "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
+      "publisher": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5"
+    },
+    {
+      "title": "What 23-Hour Trading on Wall Street Means for Investors in Asia - Bloomberg.com",
+      "publisher": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5"
+    },
+    {
+      "title": "Musk Says \u201cDemand Exceeds Production Right Now\u201d at Tesla. Europe\u2019s November Numbers Back Him - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWMwcEpwcWprSHBTS0NEQUlyM2pYYzhKTWRwQnV5NWItZWZBNEJ6VmVFM3lCblpCTnpfcWxqeFBWVUc5c1hBSldHQjdTcHpfUi1sNi04bzRpZTAybDVyREJuZjZVRDMxb05FZUFZZGtHNlF1cUNXb3RWSjA0d1lNRGhUMVVXc2JwU2JCS2xwdHM4Q2dhQ2dHaFI2QWNOWU5CRFE?oc=5"
+    },
+    {
+      "title": "Elon Musk\u2019s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGJwNlpPZEx0UVVMYXZmMWZPajdPTHlCMjhlNEZSTXJoQlhsODR5OXFXdkhNVHBDRktlcGt5WUdLWkdfbTY4YWdXeG03MHJxR2NGRHI1YVBna2REX24tXzltb2Z1cDJ0ZkhrMGY3bUl1bjRlTnNyY2tWZTV2bFp2UW5kaHB0b3kwVUItbmN2Y1QzQWdFQlE?oc=5"
+    },
+    {
+      "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5"
+    },
+    {
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
+      "publisher": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5"
+    },
+    {
+      "title": "Do Retirees Have Too Much Money in the Stock Market? - A Wealth of Common Sense",
+      "publisher": "A Wealth of Common Sense",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1RYVVNYUUxpSEQ0dnFpR19FZThvYkV6UWoyTW5DWThRZUNtSWxTMVh0c2lzdGVmVGttOXRXc2NDdmN0MXZNU2x1UGJvNXJLZzRGWGlIc2pFMUJCVzVtZHdKT2V5dzFweF95Q19rNktzV0FsdWM0bXo3QU01c2lrbUtaSW1fM0tRM2c3b2wxclBSbHJwODNjVA?oc=5"
+    },
+    {
+      "title": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls - Morningstar",
+      "publisher": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUFXc3RrcXpxOC15ckdNVnZTUUJNdmNvczNXd0JJamZ1SllsTW9nVHozdlRsYzlZLXk2ZnNOOXQ2N0xNdnZRVWJ4N1RnTG5vc3ZqanZnMVlPak1ud196cFFGWjNpeTRGZUFHZ1llNW44dklWRkw5Wm0tTThJVTFfaXNjWUZzLTBIQUxHaFIzczdLbGF0alRFNUxCcXJkM3NQRGprd1lxdklTODhPYlN1aWtlSkU5ZFplOHFkVTVyWmU?oc=5"
+    },
+    {
+      "title": "Warren Buffett and the origin of TKer Stock Market Truth No. 1 \ud83e\udd14 - TKer by Sam Ro",
+      "publisher": "TKer by Sam Ro",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42eUR1MkZxU2N0d2l0OXZmZXRGVVpEUUdYeU5rZjczeXBwSUVoVFY1Vlc0dzFBV0F6ajhpb3k1cnNvSW5CS09ZQUF5NE5RbTNJNFMxT2M2dUtYVE81UEJRYjJBbkJrblVuU3NDSzMyMUQ3eWRMZXBSOA?oc=5"
+    },
+    {
+      "title": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy. - Nasdaq",
+      "publisher": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzgwYmJUUjVNUU4xaTFFZGxLZXVFZXhkWUM4bUpfNUVVYnozZWxBMElMWWlOaDZ3Z3ZIUG9POG5LcS1SNzFzaGZVUHU1cWU2R1c5dkhoYS14UHBPZzRpMnlSSkU5Qi13cGdoVkwybnZVUk5rdF8wTDhSVjJSSnQ1bDFMYzAtYTJLc0RNVzZjQVY3SnJLUC1IWA?oc=5"
+    }
+  ],
+  "tickers": {
+    "ARW": [
+      {
+        "title": "INGM's Operating Leverage Lifts Profit Growth: Can Momentum Last?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ingms-operating-leverage-lifts-profit-160600313.html"
+      },
+      {
+        "title": "MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mrvl-q3-earnings-beat-data-143100510.html"
+      },
+      {
+        "title": "5 Broker-Favored Stocks to Bet on Amid Market Volatility",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/5-broker-favored-stocks-bet-114500511.html"
+      },
+      {
+        "title": "3 Top-Ranked Tech Stocks Trading at a Discount to Buy Now",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-ranked-tech-stocks-190000688.html"
+      },
+      {
+        "title": "Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-axt-092700498.html"
+      },
+      {
+        "title": "CDW Just Raised Its Dividend 8%. This Overlooked Tech Stock Deserves a Closer Look",
+        "publisher": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/11/29/cdw-just-raised-its-dividend-8-this-overlooked-tech-stock-deserves-a-closer-look/"
+      },
+      {
+        "title": "Bet on 3 Momentum Anomaly Stocks Amid NVIDIA Volte-Face, Tariff Threat",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/bet-3-momentum-anomaly-stocks-141200140.html"
+      },
+      {
+        "title": "Is Arrow Electronics (ARW) Stock Outpacing Its Computer and Technology Peers This Year?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/arrow-electronics-arw-stock-outpacing-134003936.html"
+      }
+    ],
+    "CF": [
+      {
+        "title": "Why Is CF (CF) Up 1.4% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-cf-cf-1-4-153015760.html"
+      },
+      {
+        "title": "Mosaic's Faustina Plant Sale to CF Strengthens Financial Flexibility",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mosaics-faustina-plant-sale-cf-153700613.html"
+      },
+      {
+        "title": "What Did CF Industries Stock Investors Miss Before The Run?",
+        "publisher": "Trefis",
+        "link": "https://www.trefis.com/stock/cf/articles/627632/what-did-cf-industries-stock-investors-miss-before-the-run/2026-11-23"
+      },
+      {
+        "title": "Every Corn Row Needs Nitrogen and Potash, and $90,000 Across These 3 Fertilizer Stocks Pays More Than $2,900 a Year",
+        "publisher": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/11/22/every-corn-row-needs-nitrogen-and-potash-and-90000-across-these-3-fertilizer-stocks-pays-more-than-2900-a-year/"
+      },
+      {
+        "title": "Is CF Industries (NYSE:CF) One of the Best Fertilizer Stocks to Buy Now?",
+        "publisher": "Insider Monkey",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-nyse-cf-one-145704655.html"
+      },
+      {
+        "title": "CF Industries (CF) Stock Still Looks Undervalued on Earnings",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-cf-stock-still-080900192.html"
+      },
+      {
+        "title": "Is CF Industries Holdings (CF) A Bargain After Cost Pressures Clouded Its Valuation?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-holdings-cf-bargain-060956641.html"
+      },
+      {
+        "title": "CF Industries Holdings (CF) Yazoo City Outage Now Stretches Into First Half Of 2027",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-holdings-cf-yazoo-161129103.html"
+      }
+    ],
+    "HALO": [
+      {
+        "title": "Can Halozyme Stock Hit $140?",
+        "publisher": "Trefis",
+        "link": "https://www.trefis.com/stock/halo/articles/630868/can-halozyme-stock-hit-140/2026-12-03"
+      },
+      {
+        "title": "Halozyme: an undercovered royalty growth compounder",
+        "publisher": "Investing.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/halozyme-undercovered-royalty-growth-compounder-141020567.html"
+      },
+      {
+        "title": "HALO vs. PBYI: Which Oncology-Focused Biotech Stock Is the Better Buy?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/healthcare/articles/halo-vs-pbyi-oncology-focused-151500541.html"
+      },
+      {
+        "title": "Merck Sinks 9.5% in a Week as It Scraps a Blood Cancer Drug and Healthcare Sells Off. Time to Buy?",
+        "publisher": "TIKR",
+        "link": "https://www.tikr.com/blog/merck-sinks-9-5-in-a-week-as-it-scraps-a-blood-cancer-drug-and-healthcare-sells-off-time-to-buy?ref=yahoofinance&tlnk=yf-261121-6539mg9r"
+      },
+      {
+        "title": "HALO Faces Legal Setback in Germany Over MRK's Keytruda SC, Stock Down",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/healthcare/articles/halo-faces-legal-setback-germany-141000944.html"
+      },
+      {
+        "title": "Sector Update: Healthcare Stocks Softer in Afternoon Trading",
+        "publisher": "MT Newswires",
+        "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-afternoon-183211842.html"
+      },
+      {
+        "title": "HALO Stock Hits Over 3-Month Lows, As German Court Overturns Temporary Ban On Merck\u2019s Keytruda SC",
+        "publisher": "Stocktwits",
+        "link": "https://stocktwits.com/news-articles/markets/equity/halo-stock-hits-over-3-month-lows-as-german-court-overturns-temporary-ban-on-merck-s-keytruda-sc/cNbiWYcR90i"
+      },
+      {
+        "title": "HALO Rallies More Than 40% in 6 Months: How Should You Play the Stock?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/halo-rallies-more-40-6-142700968.html"
+      }
+    ],
+    "INCY": [
+      {
+        "title": "Incyte: 3 Key Takeaways for Long-Term Investors",
+        "publisher": "Motley Fool",
+        "link": "https://www.fool.com/earnings/takeaways/2026/12/04/incyte-3-key-takeaways-for-long-term-investors/"
+      },
+      {
+        "title": "Biogen Stock Hits 52-Week High Despite Mixed Lupus Drug Results",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/healthcare/articles/biogen-stock-hits-52-week-151200366.html"
+      },
+      {
+        "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+        "publisher": "BioPharma Dive",
+        "link": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/"
+      },
+      {
+        "title": "INCY's Povorcitinib Meets Goals in 2 Phase III Skin Disease Studies",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/healthcare/articles/incys-povorcitinib-meets-goals-2-122500834.html"
+      },
+      {
+        "title": "Incyte Flies, Falls And Flounders \u2014 The News Behind Its Move",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/news/technology/incyte-stock-pn-treatment-skin-diseases/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html"
+      },
+      {
+        "title": "Roblox upgraded, Progressive downgraded: Wall Street's top analyst calls",
+        "publisher": "The Fly",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html"
+      },
+      {
+        "title": "Incyte (INCY) Could Be 6% Undervalued On EU Povofortay Approval",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/healthcare/articles/incyte-incy-could-6-undervalued-041039208.html"
+      }
+    ],
+    "KLAC": [
+      {
+        "title": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-ai-memory-stocks-watch-131124302.html"
+      },
+      {
+        "title": "KLA (KLAC) Heads To UBS Conference, Is The Stock Cheap Or Expensive?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-heads-ubs-conference-161107741.html"
+      },
+      {
+        "title": "SiTime (SITM) Up 33.1% Since Last Earnings Report: Can It Continue?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sitime-sitm-33-1-since-153013788.html"
+      },
+      {
+        "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+        "publisher": "TIKR",
+        "link": "https://www.tikr.com/blog/applied-materials-sinks-6-lam-research-down-7-as-openai-revenue-shortfall-hits-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cw3vww9r"
+      },
+      {
+        "title": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-overvalued-21-34x-p-132400163.html"
+      },
+      {
+        "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+        "publisher": "TipRanks",
+        "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html"
+      },
+      {
+        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+        "publisher": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"
+      },
+      {
+        "title": "Can KLA Stock Jump 40%?",
+        "publisher": "Trefis",
+        "link": "https://www.trefis.com/stock/klac/articles/630933/can-kla-stock-jump-40-2/2026-12-03"
+      }
+    ],
+    "NBIX": [
+      {
+        "title": "Acadia Pharmaceuticals And 2 Other Biotech Stocks To Watch",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/healthcare/articles/acadia-pharmaceuticals-2-other-biotech-091210462.html"
+      },
+      {
+        "title": "This Biotech Stock Flashes Buy Point With Bets On Blockbuster Drug Growth, Portfolio Expansion",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/research/biotech-stock-neurocrine-biosciences-nbix-drugs-markets-medications-trading-investing/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "Why Is Corcept (CORT) Down 7.1% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-corcept-cort-down-7-153010088.html"
+      },
+      {
+        "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+        "publisher": "Yahoo Finance Video",
+        "link": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html"
+      },
+      {
+        "title": "Neurocrine (NBIX) Up 1.3% Since Last Earnings Report: Can It Continue?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/neurocrine-nbix-1-3-since-153015272.html"
+      },
+      {
+        "title": "Implied Volatility Surging for Neurocrine Biosciences Stock Options",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-neurocrine-biosciences-142400442.html"
+      },
+      {
+        "title": "Mentari Therapeutics (MTRI) Stock Is Up 11.2% Today Without Company News",
+        "publisher": "GuruFocus.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mentari-therapeutics-mtri-stock-11-164526890.html"
+      }
+    ],
+    "RNR": [
+      {
+        "title": "RNR or WRB: Which Is the Better Value Stock Right Now?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/rnr-wrb-better-value-stock-154002797.html"
+      },
+      {
+        "title": "HIG Stock Trades at a Discount: Should Investors Hold or Buy?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/hig-stock-trades-discount-investors-165600191.html"
+      },
+      {
+        "title": "Why Is RenaissanceRe (RNR) Up 3.8% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-renaissancere-rnr-3-8-153017288.html"
+      },
+      {
+        "title": "RenaissanceRe (RNR) Stock May Be Undervalued Despite Its 130% Run",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/renaissancere-rnr-stock-may-undervalued-131224362.html"
+      },
+      {
+        "title": "Can Munich Re Sustain Growth as Reinsurance Pricing Moderates?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/munich-sustain-growth-reinsurance-pricing-165800876.html"
+      },
+      {
+        "title": "Best Value Stocks to Buy for November 19th",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-november-071000912.html"
+      },
+      {
+        "title": "RenaissanceRe: 3 Key Takeaways for Long-Term Investors",
+        "publisher": "Motley Fool",
+        "link": "https://www.fool.com/earnings/takeaways/2026/11/13/renaissancere-3-key-takeaways-for-long-term-investors/"
+      },
+      {
+        "title": "Zacks Investment Ideas feature highlights: American Healthcare REIT, RenaissanceRe and Cheniere Energy",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-065300177.html"
+      }
+    ],
+    "RRC": [
+      {
+        "title": "Comstock (CRK) Down 3.1% Since Last Earnings Report: Can It Rebound?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/comstock-crk-down-3-1-153020148.html"
+      },
+      {
+        "title": "\u201cWe\u2019re Running Out Of Power.\u201d Kevin O\u2019Leary Calls Natural Gas \u201cOne Of The Best Sectors To Invest In For The Next Three Years.\u201d Here Are The Stocks To Buy If He\u2019s Right",
+        "publisher": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/12/03/were-running-out-of-power-kevin-oleary-calls-natural-gas-one-of-the-best-sectors-to-invest-in-for-the-next-three-years-here-are-the-stocks-to-buy-if-hes-right/"
+      },
+      {
+        "title": "DVN Stock Slips Below 50-Day & 200-Day SMA: Time to Buy or Exit?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/dvn-stock-slips-below-50-161400210.html"
+      },
+      {
+        "title": "Range Resources (RRC) Down 9.4% Since Last Earnings Report: Can It Rebound?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/range-resources-rrc-down-9-153017836.html"
+      },
+      {
+        "title": "ETFs Are Net Sellers of Range Resources (RRC) on Thursday",
+        "publisher": "GuruFocus.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-range-resources-110322138.html"
+      },
+      {
+        "title": "3 Energy Stocks With P E Ratios Under 13",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/energy/articles/3-energy-stocks-p-e-110947930.html"
+      },
+      {
+        "title": "Range Resources (RRC) Stock May Be 46% Undervalued On Iran War Risk",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/range-resources-rrc-stock-may-141228543.html"
+      },
+      {
+        "title": "Can Expand Energy Stock Hit $120?",
+        "publisher": "Trefis",
+        "link": "https://www.trefis.com/stock/exe/articles/626799/can-expand-energy-stock-hit-120/2026-11-19"
+      }
+    ],
+    "SEIC": [
+      {
+        "title": "ETFs Are Net Sellers of SEI Investments (SEIC) on Nov. 25",
+        "publisher": "GuruFocus.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-sei-investments-110226684.html"
+      },
+      {
+        "title": "Why LPL Financial Stock Could Gain From Rising Client Cash Balances",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-lpl-financial-stock-could-021022373.html"
+      },
+      {
+        "title": "SEI (SEIC) Down 0.9% Since Last Earnings Report: Can It Rebound?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sei-seic-down-0-9-153010091.html"
+      },
+      {
+        "title": "Apollo Unites With Victory Capital to Broaden Private Markets Access",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/apollo-unites-victory-capital-broaden-164900056.html"
+      },
+      {
+        "title": "Franklin Templeton Is Seeing a Turnaround. The Stock Is, Too.",
+        "publisher": "Barrons.com",
+        "link": "https://www.barrons.com/articles/franklin-templeton-stock-price-technical-5f2ac90a?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "title": "Carlyle, SEI Investments Debut Retail Private Markets Fund",
+        "publisher": "Wealth Management",
+        "link": "https://www.wealthmanagement.com/alternative-investments/carlyle-sei-investments-debut-retail-private-markets-fund"
+      },
+      {
+        "title": "3 Brokerage Stocks Investors Are Watching For Higher Interest Rates",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-brokerage-stocks-investors-watching-231157794.html"
+      },
+      {
+        "title": "Will Truist's Merchant Services Expansion Boost Growth Prospects?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/small-business/articles/truists-merchant-services-expansion-boost-124700743.html"
+      }
+    ],
+    "TPL": [
+      {
+        "title": "Top 3 Energy Stocks To Watch In December 2026",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/energy/articles/top-3-energy-stocks-watch-131319068.html"
+      },
+      {
+        "title": "Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-texas-pacific-tpl-0-153027164.html"
+      },
+      {
+        "title": "Texas Pacific Land (TPL) Stock Looks Expensive On Its 107% Five Year Run",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/texas-pacific-land-tpl-stock-070820383.html"
+      },
+      {
+        "title": "Texas Pacific Land to acquire EagleRock in $3bn transaction",
+        "publisher": "IntelliNews",
+        "link": "http://www.intellinews.com/texas-pacific-land-to-acquire-eaglerock-in-3bn-transaction-488902/"
+      },
+      {
+        "title": "Texas Pacific Land's $3B EagleRock Deal Expands Permian Footprint",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/energy/articles/texas-pacific-lands-3b-eaglerock-162700553.html"
+      },
+      {
+        "title": "EagleRock Land (EROK) Agrees To Texas Pacific Land Merger, Is 45% Below Fair Value?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/eaglerock-land-erok-agrees-texas-101905224.html"
+      },
+      {
+        "title": "What Does EagleRock Land (EROK) Merger Deal Mean For Shareholders?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/does-eaglerock-land-erok-merger-081431511.html"
+      },
+      {
+        "title": "Texas Pacific Land agrees $3bn all-stock acquisition of EagleRock",
+        "publisher": "Offshore Technology",
+        "link": "https://www.offshore-technology.com/news/texas-pacific-land-3bn-acquisition-eaglerock/"
+      }
+    ],
+    "VIK": [
+      {
+        "title": "Strong Share Price Appreciation Prompts Position Harvesting in Viking Holdings (VIK)",
+        "publisher": "Insider Monkey",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/strong-share-price-appreciation-prompts-160554913.html"
+      },
+      {
+        "title": "Is Viking Stock Overpriced Now That Growth Has Slowed?",
+        "publisher": "Trefis",
+        "link": "https://www.trefis.com/stock/vik/articles/630829/is-viking-stock-overpriced-now-that-growth-has-slowed/2026-12-03"
+      },
+      {
+        "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-home-depot-hd-ulta-stock-viking-markets-investing-trading/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "Viking, IBD Stock Of The Day, Is Cruising Toward Buy Points After Scraping Bottom",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/research/ibd-stock-of-the-day/viking-stock-buy-points-travel-oil-prices/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "Stock Market Today: Dow, Nasdaq Surge As Jensen Huang Makes This Nvidia Promise; Anthropic Falls",
+        "publisher": "Investor's Business Daily",
+        "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-crowdstrike-zscaler/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "RCL or VIK: Which Is the Better Value Stock Right Now?",
+        "publisher": "Zacks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/rcl-vik-better-value-stock-154003149.html"
+      },
+      {
+        "title": "Viking Is the Latest Cruise Line Stock to Survive the Market's Wild Waves",
+        "publisher": "Motley Fool",
+        "link": "https://www.fool.com/investing/2026/11/19/viking-is-the-latest-cruise-line-stock-to-survive-the-market-s-wild-waves/"
+      },
+      {
+        "title": "Viking Holdings Stock Earnings Miss After River Cruise Disruptions##",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/viking-holdings-stock-earnings-miss-101958710.html"
+      }
+    ],
+    "VIRT": [
+      {
+        "title": "Virtu Financial shares fall 5% as company abandons brokerage sale",
+        "publisher": "Investing.com",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/virtu-financial-shares-fall-5-211459459.html"
+      },
+      {
+        "title": "3 US Stocks That Could Benefit From Higher Trading Volumes After Nvidia News",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-could-benefit-211131147.html"
+      },
+      {
+        "title": "3 UK Brokerage Stocks In Focus As Anthropic IPO Nears",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-uk-brokerage-stocks-focus-100900809.html"
+      },
+      {
+        "title": "What Does Virtu Financial (VIRT) Gain From Moving Its Legal Home To Texas?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/does-virtu-financial-virt-gain-201301917.html"
+      },
+      {
+        "title": "Virtu Financial (VIRT) Stock May Be 46% Undervalued Following Strong Q3 Earnings",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/virtu-financial-virt-stock-may-160957425.html"
+      },
+      {
+        "title": "Earnings Beat Might Change The Case For Investing In Virtu Financial Stock (VIRT)",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-might-change-case-150958812.html"
+      },
+      {
+        "title": "Why Did Virtu Financial (VIRT) Move Today?",
+        "publisher": "Simply Wall St.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-virtu-financial-virt-141022532.html"
+      },
+      {
+        "title": "Delaware\u2019s federal court forced litigation funders into the open. Its most important court still lets them hide",
+        "publisher": "Fortune",
+        "link": "https://finance.yahoo.com/economy/policy/articles/delaware-federal-court-forced-litigation-205117967.html"
+      }
+    ]
+  }
+}
