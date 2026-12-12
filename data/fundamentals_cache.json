@@ -84,38 +84,38 @@
     "trailingPE": 32.14754
   },
   "AAPL": {
-    "_asof": "2026-12-05T03:00:02.807408+00:00",
+    "_asof": "2026-12-12T11:21:21.569027+00:00",
     "beta": 1.071,
     "debtToEquity": 84.286,
-    "dividendYield": 0.31,
+    "dividendYield": 0.32,
     "earningsGrowth": 0.141,
-    "forwardPE": 32.713406,
+    "forwardPE": 32.02988,
     "freeCashflow": 105658376192,
     "grossMargins": 0.48786,
     "industry": "Consumer Electronics",
-    "marketCap": 5026245771264,
-    "priceToSalesTrailing12Months": 10.496844,
+    "marketCap": 4921323159552,
+    "priceToSalesTrailing12Months": 10.277723,
     "profitMargins": 0.27604,
     "returnOnEquity": 1.42257,
     "revenueGrowth": 0.117,
     "sector": "Technology",
-    "trailingPE": 38.51559
+    "trailingPE": 37.711582
   },
   "ABBV": {
-    "_asof": "2026-12-05T03:00:07.264700+00:00",
+    "_asof": "2026-12-12T11:21:25.817571+00:00",
     "beta": 0.199,
-    "dividendYield": 2.42,
+    "dividendYield": 2.38,
     "earningsGrowth": 22.821,
-    "forwardPE": 17.853893,
+    "forwardPE": 17.92325,
     "freeCashflow": 17693124608,
     "grossMargins": 0.73724,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 511813255168,
-    "priceToSalesTrailing12Months": 7.753102,
+    "marketCap": 513987444736,
+    "priceToSalesTrailing12Months": 7.786037,
     "profitMargins": 0.15666,
     "revenueGrowth": 0.103,
     "sector": "Healthcare",
-    "trailingPE": 49.750854
+    "trailingPE": 49.962196
   },
   "ABNB": {
     "_asof": "2026-12-05T03:00:42.618162+00:00",
@@ -136,22 +136,22 @@
     "trailingPE": 33.857414
   },
   "ABT": {
-    "_asof": "2026-12-05T03:00:18.272235+00:00",
+    "_asof": "2026-12-12T11:21:34.630989+00:00",
     "beta": 0.53,
     "debtToEquity": 60.899,
-    "dividendYield": 2.47,
+    "dividendYield": 2.42,
     "earningsGrowth": -0.436,
-    "forwardPE": 17.505016,
+    "forwardPE": 17.553917,
     "freeCashflow": 6066999808,
     "grossMargins": 0.57171,
     "industry": "Medical Devices",
-    "marketCap": 179792855040,
-    "priceToSalesTrailing12Months": 3.7278993,
+    "marketCap": 180295122944,
+    "priceToSalesTrailing12Months": 3.7383137,
     "profitMargins": 0.09747,
     "returnOnEquity": 0.09137999,
     "revenueGrowth": 0.145,
     "sector": "Healthcare",
-    "trailingPE": 38.735073
+    "trailingPE": 38.84328
   },
   "ACGL": {
     "_asof": "2026-12-05T03:01:14.280164+00:00",
@@ -261,22 +261,22 @@
     "trailingPE": 37.52062
   },
   "ADI": {
-    "_asof": "2026-12-05T03:00:17.799801+00:00",
+    "_asof": "2026-12-12T11:21:36.411366+00:00",
     "beta": 1.299,
     "debtToEquity": 34.796,
-    "dividendYield": 1.2,
+    "dividendYield": 1.3,
     "earningsGrowth": 1.125,
-    "forwardPE": 17.678982,
+    "forwardPE": 17.075953,
     "freeCashflow": 4429537280,
     "grossMargins": 0.67363,
     "industry": "Semiconductors",
-    "marketCap": 168980185088,
-    "priceToSalesTrailing12Months": 11.132463,
+    "marketCap": 163439050752,
+    "priceToSalesTrailing12Months": 10.767412,
     "profitMargins": 0.32923,
     "returnOnEquity": 0.14758,
     "revenueGrowth": 0.422,
     "sector": "Technology",
-    "trailingPE": 34.288933
+    "trailingPE": 33.164543
   },
   "ADM": {
     "_asof": "2026-12-05T03:01:18.253268+00:00",
@@ -846,22 +846,22 @@
     "trailingPE": 14.830986
   },
   "AMAT": {
-    "_asof": "2026-12-05T03:00:11.075698+00:00",
+    "_asof": "2026-12-12T11:21:31.069291+00:00",
     "beta": 1.711,
     "debtToEquity": 25.021,
-    "dividendYield": 0.62,
+    "dividendYield": 0.68,
     "earningsGrowth": 0.431,
-    "forwardPE": 12.986248,
+    "forwardPE": 12.426273,
     "freeCashflow": 2520250112,
     "grossMargins": 0.49988,
     "industry": "Semiconductor Equipment & Materials",
-    "marketCap": 255220940800,
-    "priceToSalesTrailing12Months": 7.4093056,
+    "marketCap": 245912027136,
+    "priceToSalesTrailing12Months": 7.139059,
     "profitMargins": 0.29286,
     "returnOnEquity": 0.4337,
     "revenueGrowth": 0.531,
     "sector": "Technology",
-    "trailingPE": 25.48336
+    "trailingPE": 24.553883
   },
   "AMCR": {
     "_asof": "2026-12-05T03:01:47.161510+00:00",
@@ -882,22 +882,22 @@
     "trailingPE": 19.393164
   },
   "AMD": {
-    "_asof": "2026-12-05T03:00:05.835431+00:00",
+    "_asof": "2026-12-12T11:21:24.794758+00:00",
     "beta": 2.573,
     "debtToEquity": 13.469,
     "dividendYield": 0.0,
     "earningsGrowth": 0.938,
-    "forwardPE": 25.577368,
+    "forwardPE": 23.871204,
     "freeCashflow": 7357125120,
     "grossMargins": 0.56,
     "industry": "Semiconductors",
-    "marketCap": 746666328064,
-    "priceToSalesTrailing12Months": 16.433365,
+    "marketCap": 695590977536,
+    "priceToSalesTrailing12Months": 15.309248,
     "profitMargins": 0.16769,
     "returnOnEquity": 0.1196,
     "revenueGrowth": 0.447,
     "sector": "Technology",
-    "trailingPE": 96.397446
+    "trailingPE": 89.80342
   },
   "AME": {
     "_asof": "2026-12-05T03:00:54.649260+00:00",
@@ -936,22 +936,22 @@
     "trailingPE": 14.2371855
   },
   "AMGN": {
-    "_asof": "2026-12-05T03:00:12.775644+00:00",
+    "_asof": "2026-12-12T11:21:29.482210+00:00",
     "beta": 0.417,
     "debtToEquity": 376.303,
-    "dividendYield": 2.11,
+    "dividendYield": 2.24,
     "earningsGrowth": 0.194,
-    "forwardPE": 19.28035,
+    "forwardPE": 18.7613,
     "freeCashflow": 7376750080,
     "grossMargins": 0.72464997,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 262531399680,
-    "priceToSalesTrailing12Months": 6.7483587,
+    "marketCap": 255483314176,
+    "priceToSalesTrailing12Months": 6.567188,
     "profitMargins": 0.24139999,
     "returnOnEquity": 0.78353,
     "revenueGrowth": 0.085,
     "sector": "Healthcare",
-    "trailingPE": 28.136232
+    "trailingPE": 27.38087
   },
   "AMH": {
     "_asof": "2026-12-05T03:02:30.114549+00:00",
@@ -1044,22 +1044,22 @@
     "trailingPE": 18.62319
   },
   "AMZN": {
-    "_asof": "2026-12-05T03:00:03.525663+00:00",
+    "_asof": "2026-12-12T11:21:22.225819+00:00",
     "beta": 1.46,
     "debtToEquity": 49.681,
     "dividendYield": 0.0,
     "earningsGrowth": -0.031,
-    "forwardPE": 23.294724,
+    "forwardPE": 23.08864,
     "freeCashflow": -34731749376,
     "grossMargins": 0.51374,
     "industry": "Internet Retail",
-    "marketCap": 2752159940608,
-    "priceToSalesTrailing12Months": 3.4511788,
+    "marketCap": 2729127968768,
+    "priceToSalesTrailing12Months": 3.422297,
     "profitMargins": 0.16900998,
     "returnOnEquity": 0.27416,
     "revenueGrowth": 0.121,
     "sector": "Consumer Cyclical",
-    "trailingPE": 20.575586
+    "trailingPE": 20.07876
   },
   "AN": {
     "_asof": "2026-12-05T03:03:40.724409+00:00",
@@ -1080,21 +1080,21 @@
     "trailingPE": 8.712981
   },
   "ANET": {
-    "_asof": "2026-12-05T03:00:14.680725+00:00",
+    "_asof": "2026-12-12T11:21:33.082909+00:00",
     "beta": 1.601,
     "dividendYield": 0.0,
     "earningsGrowth": 0.821,
-    "forwardPE": 32.47474,
+    "forwardPE": 31.3997,
     "freeCashflow": 3001337600,
     "grossMargins": 0.62881,
     "industry": "Computer Hardware",
-    "marketCap": 247690035200,
-    "priceToSalesTrailing12Months": 20.83162,
+    "marketCap": 239490547712,
+    "priceToSalesTrailing12Months": 20.142012,
     "profitMargins": 0.39966,
     "returnOnEquity": 0.33519,
     "revenueGrowth": 0.585,
     "sector": "Technology",
-    "trailingPE": 52.56032
+    "trailingPE": 50.820374
   },
   "AON": {
     "_asof": "2026-12-05T03:00:46.004052+00:00",
@@ -1186,22 +1186,22 @@
     "sector": "Industrials"
   },
   "APH": {
-    "_asof": "2026-12-05T03:00:15.195557+00:00",
+    "_asof": "2026-12-12T11:21:34.410433+00:00",
     "beta": 1.272,
     "debtToEquity": 103.47,
-    "dividendYield": 0.73,
+    "dividendYield": 0.8,
     "earningsGrowth": 0.612,
-    "forwardPE": 21.647362,
+    "forwardPE": 20.340279,
     "freeCashflow": 4296674816,
     "grossMargins": 0.39209,
     "industry": "Electronic Components",
-    "marketCap": 195886497792,
-    "priceToSalesTrailing12Months": 5.9275303,
+    "marketCap": 184058740736,
+    "priceToSalesTrailing12Months": 5.569622,
     "profitMargins": 0.17950001,
     "returnOnEquity": 0.40078,
     "revenueGrowth": 0.651,
     "sector": "Technology",
-    "trailingPE": 34.491306
+    "trailingPE": 32.2684
   },
   "APLD": {
     "_asof": "2026-12-05T03:03:43.420801+00:00",
@@ -1597,22 +1597,22 @@
     "trailingPE": 23.17596
   },
   "AVGO": {
-    "_asof": "2026-12-05T03:00:03.984634+00:00",
+    "_asof": "2026-12-12T11:21:22.683774+00:00",
     "beta": 1.503,
-    "debtToEquity": 59.604,
-    "dividendYield": 0.76,
-    "earningsGrowth": 2.153,
-    "forwardPE": 16.428988,
-    "freeCashflow": 30596499456,
-    "grossMargins": 0.75515,
+    "debtToEquity": 50.87,
+    "dividendYield": 0.82,
+    "earningsGrowth": 0.846,
+    "forwardPE": 18.190378,
+    "freeCashflow": 32387999744,
+    "grossMargins": 0.74146,
     "industry": "Semiconductors",
-    "marketCap": 1514099965952,
-    "priceToSalesTrailing12Months": 16.992502,
-    "profitMargins": 0.42944,
-    "returnOnEquity": 0.44245,
-    "revenueGrowth": 0.855,
+    "marketCap": 1674589372416,
+    "priceToSalesTrailing12Months": 15.719269,
+    "profitMargins": 0.42679,
+    "returnOnEquity": 0.46925,
+    "revenueGrowth": 0.967,
     "sector": "Technology",
-    "trailingPE": 38.44606
+    "trailingPE": 44.517765
   },
   "AVT": {
     "_asof": "2026-12-05T03:03:14.520576+00:00",
@@ -1840,20 +1840,20 @@
     "trailingPE": 17.49123
   },
   "BAC": {
-    "_asof": "2026-12-05T03:00:10.088659+00:00",
+    "_asof": "2026-12-12T11:21:28.546274+00:00",
     "beta": 1.187,
-    "dividendYield": 2.7,
+    "dividendYield": 2.82,
     "earningsGrowth": -0.125,
-    "forwardPE": 9.048706,
+    "forwardPE": 8.764484,
     "grossMargins": 0.0,
     "industry": "Banks - Diversified",
-    "marketCap": 322929786880,
-    "priceToSalesTrailing12Months": 2.8111408,
+    "marketCap": 312786485248,
+    "priceToSalesTrailing12Months": 2.7228422,
     "profitMargins": 0.28064,
     "returnOnEquity": 0.1073,
     "revenueGrowth": 0.034,
     "sector": "Financial Services",
-    "trailingPE": 11.169451
+    "trailingPE": 11.110294
   },
   "BAH": {
     "_asof": "2026-12-05T03:02:25.960591+00:00",
@@ -2283,22 +2283,22 @@
     "trailingPE": 159.78378
   },
   "BLK": {
-    "_asof": "2026-12-05T03:00:18.500063+00:00",
+    "_asof": "2026-12-12T11:21:35.747742+00:00",
     "beta": 1.361,
     "debtToEquity": 22.11,
-    "dividendYield": 1.98,
+    "dividendYield": 2.11,
     "earningsGrowth": 0.254,
-    "forwardPE": 17.624374,
+    "forwardPE": 16.785313,
     "freeCashflow": 8455499776,
     "grossMargins": 0.48283002,
     "industry": "Asset Management",
-    "marketCap": 176768483328,
-    "priceToSalesTrailing12Months": 6.1932764,
+    "marketCap": 167876788224,
+    "priceToSalesTrailing12Months": 5.881746,
     "profitMargins": 0.24216999,
     "returnOnEquity": 0.11607,
     "revenueGrowth": 0.191,
     "sector": "Financial Services",
-    "trailingPE": 26.063297
+    "trailingPE": 24.752277
   },
   "BLSH": {
     "_asof": "2026-12-05T03:04:09.210891+00:00",
@@ -2646,20 +2646,20 @@
     "trailingPE": 11.057888
   },
   "C": {
-    "_asof": "2026-12-05T03:00:15.933546+00:00",
+    "_asof": "2026-12-12T11:21:33.746103+00:00",
     "beta": 1.159,
-    "dividendYield": 2.28,
+    "dividendYield": 2.49,
     "earningsGrowth": 0.534,
-    "forwardPE": 8.8625,
+    "forwardPE": 8.185213,
     "grossMargins": 0.0,
     "industry": "Banks - Diversified",
-    "marketCap": 192980287488,
-    "priceToSalesTrailing12Months": 2.3167179,
+    "marketCap": 178232426496,
+    "priceToSalesTrailing12Months": 2.1396706,
     "profitMargins": 0.23208,
     "returnOnEquity": 0.09353,
     "revenueGrowth": 0.08,
     "sector": "Financial Services",
-    "trailingPE": 11.363547
+    "trailingPE": 10.920893
   },
   "CACC": {
     "_asof": "2026-12-05T03:04:01.360953+00:00",
@@ -2813,22 +2813,22 @@
     "trailingPE": 34.80347
   },
   "CAT": {
-    "_asof": "2026-12-05T03:00:11.528030+00:00",
+    "_asof": "2026-12-12T11:21:30.589674+00:00",
     "beta": 1.654,
     "debtToEquity": 210.413,
-    "dividendYield": 1.09,
+    "dividendYield": 1.23,
     "earningsGrowth": 0.461,
-    "forwardPE": 18.234753,
+    "forwardPE": 16.487349,
     "freeCashflow": 3973250048,
     "grossMargins": 0.29542,
     "industry": "Farm & Heavy Construction Machinery",
-    "marketCap": 268351537152,
-    "priceToSalesTrailing12Months": 3.4504461,
+    "marketCap": 242524913664,
+    "priceToSalesTrailing12Months": 3.118369,
     "profitMargins": 0.15212,
     "returnOnEquity": 0.56135,
     "revenueGrowth": 0.173,
     "sector": "Industrials",
-    "trailingPE": 23.0157
+    "trailingPE": 20.800629
   },
   "CAVA": {
     "_asof": "2026-12-05T03:03:17.522171+00:00",
@@ -3791,22 +3791,22 @@
     "trailingPE": 19.824677
   },
   "COP": {
-    "_asof": "2026-12-05T03:00:18.725913+00:00",
+    "_asof": "2026-12-12T11:21:35.972256+00:00",
     "beta": 0.2,
     "debtToEquity": 35.25,
-    "dividendYield": 2.71,
+    "dividendYield": 2.9,
     "earningsGrowth": 1.419,
-    "forwardPE": 11.948597,
+    "forwardPE": 11.281307,
     "freeCashflow": 11464625152,
     "grossMargins": 0.49008,
     "industry": "Oil & Gas E&P",
-    "marketCap": 162370076672,
-    "priceToSalesTrailing12Months": 2.3543496,
+    "marketCap": 151776346112,
+    "priceToSalesTrailing12Months": 2.2007418,
     "profitMargins": 0.16758,
     "returnOnEquity": 0.17656,
     "revenueGrowth": 0.293,
     "sector": "Energy",
-    "trailingPE": 14.471023
+    "trailingPE": 13.455975
   },
   "COR": {
     "_asof": "2026-12-05T03:00:47.756105+00:00",
@@ -3844,22 +3844,22 @@
     "trailingPE": 55.676693
   },
   "COST": {
-    "_asof": "2026-12-05T03:00:07.538545+00:00",
+    "_asof": "2026-12-12T11:21:26.042023+00:00",
     "beta": 0.823,
-    "debtToEquity": 28.436,
-    "dividendYield": 0.54,
-    "earningsGrowth": 0.15,
-    "forwardPE": 44.09577,
-    "freeCashflow": 6752750080,
-    "grossMargins": 0.12765999,
+    "debtToEquity": 35.62,
+    "dividendYield": 0.56,
+    "earningsGrowth": 0.258,
+    "forwardPE": 41.737465,
+    "freeCashflow": 19901624320,
+    "grossMargins": 0.1273,
     "industry": "Discount Stores",
-    "marketCap": 489675653120,
-    "priceToSalesTrailing12Months": 1.6152703,
-    "profitMargins": 0.03043,
-    "returnOnEquity": 0.28402,
-    "revenueGrowth": 0.111,
+    "marketCap": 465505517568,
+    "priceToSalesTrailing12Months": 1.493853,
+    "profitMargins": 0.03125,
+    "returnOnEquity": 0.35958,
+    "revenueGrowth": 0.126,
     "sector": "Consumer Defensive",
-    "trailingPE": 53.357803
+    "trailingPE": 51.239864
   },
   "CPAY": {
     "_asof": "2026-12-05T03:01:22.708802+00:00",
@@ -4128,21 +4128,21 @@
     "trailingPE": 14.12232
   },
   "CRWD": {
-    "_asof": "2026-12-05T03:00:11.297726+00:00",
+    "_asof": "2026-12-12T11:21:30.812504+00:00",
     "beta": 1.168,
     "debtToEquity": 13.834,
     "dividendYield": 0.0,
-    "forwardPE": 161.17479,
+    "forwardPE": 139.45724,
     "freeCashflow": 2082280704,
     "grossMargins": 0.75394,
     "industry": "Software - Infrastructure",
-    "marketCap": 275488768000,
-    "priceToSalesTrailing12Months": 47.95012,
+    "marketCap": 238480031744,
+    "priceToSalesTrailing12Months": 41.50857,
     "profitMargins": 0.01682,
     "returnOnEquity": 0.02327,
     "revenueGrowth": 0.283,
     "sector": "Technology",
-    "trailingPE": 2227.5833
+    "trailingPE": 1928.3334
   },
   "CRWV": {
     "_asof": "2026-12-05T03:01:58.432208+00:00",
@@ -4160,22 +4160,22 @@
     "sector": "Technology"
   },
   "CSCO": {
-    "_asof": "2026-12-05T03:00:07.769588+00:00",
+    "_asof": "2026-12-12T11:21:26.269110+00:00",
     "beta": 1.014,
     "debtToEquity": 60.965,
-    "dividendYield": 1.54,
+    "dividendYield": 1.43,
     "earningsGrowth": 0.583,
-    "forwardPE": 18.0721,
+    "forwardPE": 19.4368,
     "freeCashflow": 10410250240,
     "grossMargins": 0.64074,
     "industry": "Communication Equipment",
-    "marketCap": 431540371456,
-    "priceToSalesTrailing12Months": 6.444845,
+    "marketCap": 463553069056,
+    "priceToSalesTrailing12Months": 6.922939,
     "profitMargins": 0.22341,
     "returnOnEquity": 0.3038,
     "revenueGrowth": 0.244,
     "sector": "Technology",
-    "trailingPE": 29.111702
+    "trailingPE": 29.542713
   },
   "CSGP": {
     "_asof": "2026-12-05T03:02:18.884456+00:00",
@@ -4370,22 +4370,22 @@
     "trailingPE": 9.994193
   },
   "CVX": {
-    "_asof": "2026-12-05T03:00:08.480877+00:00",
+    "_asof": "2026-12-12T11:21:26.921981+00:00",
     "beta": 0.486,
     "debtToEquity": 16.769,
-    "dividendYield": 3.35,
+    "dividendYield": 3.59,
     "earningsGrowth": 1.78,
-    "forwardPE": 12.822348,
+    "forwardPE": 11.987031,
     "freeCashflow": 26048374784,
-    "grossMargins": 0.44384998,
+    "grossMargins": 0.44205,
     "industry": "Oil & Gas Integrated",
-    "marketCap": 414270652416,
-    "priceToSalesTrailing12Months": 1.8309739,
-    "profitMargins": 0.11923,
+    "marketCap": 387265298432,
+    "priceToSalesTrailing12Months": 1.7046703,
+    "profitMargins": 0.11873999,
     "returnOnEquity": 0.13853,
     "revenueGrowth": 0.348,
     "sector": "Energy",
-    "trailingPE": 15.832214
+    "trailingPE": 14.550587
   },
   "CW": {
     "_asof": "2026-12-05T03:01:53.759563+00:00",
@@ -4740,22 +4740,22 @@
     "trailingPE": 4.6534147
   },
   "DIS": {
-    "_asof": "2026-12-05T03:00:14.210558+00:00",
+    "_asof": "2026-12-12T11:21:31.737735+00:00",
     "beta": 1.353,
     "debtToEquity": 40.34,
-    "dividendYield": 1.54,
+    "dividendYield": 1.52,
     "earningsGrowth": 1.073,
-    "forwardPE": 15.1863575,
+    "forwardPE": 15.34847,
     "freeCashflow": 7451375104,
     "grossMargins": 0.38022998,
     "industry": "Entertainment",
-    "marketCap": 222095097856,
-    "priceToSalesTrailing12Months": 2.1700842,
+    "marketCap": 224947503104,
+    "priceToSalesTrailing12Months": 2.197955,
     "profitMargins": 0.09672,
     "returnOnEquity": 0.09127,
     "revenueGrowth": 0.155,
     "sector": "Communication Services",
-    "trailingPE": 23.095915
+    "trailingPE": 23.392538
   },
   "DKNG": {
     "_asof": "2026-12-05T03:02:50.988501+00:00",
@@ -6983,22 +6983,22 @@
     "trailingPE": 13.840441
   },
   "GE": {
-    "_asof": "2026-12-05T03:00:09.629896+00:00",
+    "_asof": "2026-12-12T11:21:27.595205+00:00",
     "beta": 1.365,
     "debtToEquity": 115.989,
-    "dividendYield": 0.55,
+    "dividendYield": 0.54,
     "earningsGrowth": 0.089,
-    "forwardPE": 36.208096,
+    "forwardPE": 37.120358,
     "freeCashflow": 6332375040,
     "grossMargins": 0.30065,
     "industry": "Aerospace & Defense",
-    "marketCap": 348053602304,
-    "priceToSalesTrailing12Months": 6.620009,
+    "marketCap": 357736120320,
+    "priceToSalesTrailing12Months": 6.804171,
     "profitMargins": 0.17313999,
     "returnOnEquity": 0.50165004,
     "revenueGrowth": 0.159,
     "sector": "Industrials",
-    "trailingPE": 38.493713
+    "trailingPE": 39.56457
   },
   "GEHC": {
     "_asof": "2026-12-05T03:01:11.209700+00:00",
@@ -7037,22 +7037,22 @@
     "trailingPE": 16.38071
   },
   "GEV": {
-    "_asof": "2026-12-05T03:00:13.974011+00:00",
+    "_asof": "2026-12-12T11:21:33.310981+00:00",
     "beta": 1.189,
     "debtToEquity": 29.893,
-    "dividendYield": 0.24,
+    "dividendYield": 0.29,
     "earningsGrowth": 1.933,
-    "forwardPE": 29.925533,
+    "forwardPE": 25.822618,
     "freeCashflow": 22098874368,
     "grossMargins": 0.21787001,
     "industry": "Specialty Industrial Machinery",
-    "marketCap": 207816491008,
-    "priceToSalesTrailing12Months": 4.7188125,
+    "marketCap": 181285257216,
+    "priceToSalesTrailing12Months": 4.1163774,
     "profitMargins": 0.23542,
     "returnOnEquity": 0.93035007,
     "revenueGrowth": 0.268,
     "sector": "Industrials",
-    "trailingPE": 20.613546
+    "trailingPE": 17.981884
   },
   "GFL": {
     "_asof": "2026-12-05T03:02:13.139301+00:00",
@@ -7120,17 +7120,17 @@
     "sector": "Healthcare"
   },
   "GILD": {
-    "_asof": "2026-12-05T03:00:14.451124+00:00",
+    "_asof": "2026-12-12T11:21:32.422596+00:00",
     "beta": 0.364,
     "debtToEquity": 202.462,
-    "dividendYield": 1.91,
+    "dividendYield": 1.97,
     "earningsGrowth": -0.202,
-    "forwardPE": 17.235025,
+    "forwardPE": 16.427286,
     "freeCashflow": 10676875264,
     "grossMargins": 0.79947,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 216960024576,
-    "priceToSalesTrailing12Months": 7.001421,
+    "marketCap": 206181466112,
+    "priceToSalesTrailing12Months": 6.6535907,
     "profitMargins": -0.124630004,
     "returnOnEquity": -0.22445999,
     "revenueGrowth": 0.068,
@@ -7315,40 +7315,40 @@
     "trailingPE": 10.957219
   },
   "GOOG": {
-    "_asof": "2026-12-05T03:00:04.461786+00:00",
+    "_asof": "2026-12-12T11:21:23.127376+00:00",
     "beta": 1.197,
     "debtToEquity": 22.187,
-    "dividendYield": 0.31,
+    "dividendYield": 0.33,
     "earningsGrowth": -0.262,
-    "forwardPE": 18.418186,
+    "forwardPE": 17.186779,
     "freeCashflow": -1162499968,
     "grossMargins": 0.60857,
     "industry": "Internet Content & Information",
-    "marketCap": 3463834501120,
-    "priceToSalesTrailing12Months": 7.3526835,
+    "marketCap": 3255450992640,
+    "priceToSalesTrailing12Months": 6.910348,
     "profitMargins": 0.50031,
     "returnOnEquity": 0.44286,
     "revenueGrowth": 0.247,
     "sector": "Communication Services",
-    "trailingPE": 14.712794
+    "trailingPE": 14.017999
   },
   "GOOGL": {
-    "_asof": "2026-12-05T03:00:03.751388+00:00",
+    "_asof": "2026-12-12T11:21:22.449916+00:00",
     "beta": 1.197,
     "debtToEquity": 22.187,
-    "dividendYield": 0.3,
+    "dividendYield": 0.33,
     "earningsGrowth": -0.262,
-    "forwardPE": 18.656136,
+    "forwardPE": 17.449646,
     "freeCashflow": -1162499968,
     "grossMargins": 0.60857,
     "industry": "Internet Content & Information",
-    "marketCap": 3508584841216,
-    "priceToSalesTrailing12Months": 7.447675,
+    "marketCap": 3305241837568,
+    "priceToSalesTrailing12Months": 7.016039,
     "profitMargins": 0.50031,
     "returnOnEquity": 0.44286,
     "revenueGrowth": 0.247,
     "sector": "Communication Services",
-    "trailingPE": 14.902873
+    "trailingPE": 14.194826
   },
   "GPC": {
     "_asof": "2026-12-05T03:01:59.351518+00:00",
@@ -7423,21 +7423,21 @@
     "trailingPE": 27.859749
   },
   "GS": {
-    "_asof": "2026-12-05T03:00:13.689801+00:00",
+    "_asof": "2026-12-12T11:21:31.962257+00:00",
     "beta": 1.285,
     "debtToEquity": 756.014,
-    "dividendYield": 2.37,
+    "dividendYield": 2.52,
     "earningsGrowth": 0.388,
-    "forwardPE": 11.022309,
+    "forwardPE": 10.65852,
     "grossMargins": 0.81287,
     "industry": "Capital Markets",
-    "marketCap": 236372148224,
-    "priceToSalesTrailing12Months": 3.327498,
+    "marketCap": 228593074176,
+    "priceToSalesTrailing12Months": 3.217989,
     "profitMargins": 0.31208,
     "returnOnEquity": 0.17712,
     "revenueGrowth": 0.233,
     "sector": "Financial Services",
-    "trailingPE": 11.782889
+    "trailingPE": 11.395111
   },
   "GSAT": {
     "_asof": "2026-12-05T03:03:40.500901+00:00",
@@ -7662,22 +7662,22 @@
     "trailingPE": 15.609619
   },
   "HD": {
-    "_asof": "2026-12-05T03:00:09.166998+00:00",
+    "_asof": "2026-12-12T11:21:28.100597+00:00",
     "beta": 0.907,
     "debtToEquity": 341.739,
-    "dividendYield": 2.63,
+    "dividendYield": 2.69,
     "earningsGrowth": 0.028,
-    "forwardPE": 22.757904,
+    "forwardPE": 22.070936,
     "freeCashflow": 11576625152,
     "grossMargins": 0.32614,
     "industry": "Home Improvement Retail",
-    "marketCap": 356023697408,
-    "priceToSalesTrailing12Months": 2.0793104,
+    "marketCap": 345276809216,
+    "priceToSalesTrailing12Months": 2.0165446,
     "profitMargins": 0.08375,
     "returnOnEquity": 0.94803,
     "revenueGrowth": 0.049,
     "sector": "Consumer Cyclical",
-    "trailingPE": 24.70845
+    "trailingPE": 24.282104
   },
   "HEI": {
     "_asof": "2026-12-05T03:02:05.207764+00:00",
@@ -8114,22 +8114,22 @@
     "trailingPE": 28.641224
   },
   "IBM": {
-    "_asof": "2026-12-05T03:00:12.506544+00:00",
+    "_asof": "2026-12-12T11:21:29.202816+00:00",
     "beta": 0.777,
     "debtToEquity": 185.439,
     "dividendYield": 2.46,
     "earningsGrowth": 0.25,
-    "forwardPE": 20.434685,
+    "forwardPE": 20.788214,
     "freeCashflow": 12354875392,
     "grossMargins": 0.57965,
     "industry": "Information Technology Services",
-    "marketCap": 255759138816,
-    "priceToSalesTrailing12Months": 3.6606047,
+    "marketCap": 260191748096,
+    "priceToSalesTrailing12Months": 3.7240472,
     "profitMargins": 0.15989,
     "returnOnEquity": 0.34769002,
     "revenueGrowth": 0.047,
     "sector": "Technology",
-    "trailingPE": 23.089588
+    "trailingPE": 24.149122
   },
   "ICE": {
     "_asof": "2026-12-05T03:00:31.509360+00:00",
@@ -8341,17 +8341,17 @@
     "sector": "Healthcare"
   },
   "INTC": {
-    "_asof": "2026-12-05T03:00:10.621339+00:00",
+    "_asof": "2026-12-12T11:21:30.366851+00:00",
     "beta": 2.437,
     "debtToEquity": 38.108,
     "dividendYield": 0.0,
     "earningsGrowth": -0.327,
-    "forwardPE": 32.718407,
+    "forwardPE": 30.559921,
     "freeCashflow": 806499968,
     "grossMargins": 0.40152,
     "industry": "Semiconductors",
-    "marketCap": 310980640768,
-    "priceToSalesTrailing12Months": 5.192357,
+    "marketCap": 290464759808,
+    "priceToSalesTrailing12Months": 4.849809,
     "profitMargins": -0.20089,
     "returnOnEquity": -0.0962,
     "revenueGrowth": 0.209,
@@ -8870,38 +8870,38 @@
     "sector": "Consumer Cyclical"
   },
   "JNJ": {
-    "_asof": "2026-12-05T03:00:06.540968+00:00",
+    "_asof": "2026-12-12T11:21:25.016852+00:00",
     "beta": 0.204,
     "debtToEquity": 54.767,
-    "dividendYield": 2.03,
+    "dividendYield": 2.07,
     "earningsGrowth": -0.959,
-    "forwardPE": 23.204544,
+    "forwardPE": 22.893888,
     "freeCashflow": 18501875712,
     "grossMargins": 0.67775,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 645857280000,
-    "priceToSalesTrailing12Months": 6.50181,
+    "marketCap": 622241579008,
+    "priceToSalesTrailing12Months": 6.264072,
     "profitMargins": 0.16203,
     "returnOnEquity": 0.20018,
     "revenueGrowth": 0.059,
     "sector": "Healthcare",
-    "trailingPE": 40.711685
+    "trailingPE": 39.223064
   },
   "JPM": {
-    "_asof": "2026-12-05T03:00:05.318645+00:00",
+    "_asof": "2026-12-12T11:21:23.914243+00:00",
     "beta": 1.026,
-    "dividendYield": 2.06,
+    "dividendYield": 2.18,
     "earningsGrowth": 0.099,
-    "forwardPE": 12.38349,
+    "forwardPE": 11.7985115,
     "grossMargins": 0.0,
     "industry": "Banks - Diversified",
-    "marketCap": 844085526528,
-    "priceToSalesTrailing12Months": 4.4254827,
+    "marketCap": 804384145408,
+    "priceToSalesTrailing12Months": 4.217331,
     "profitMargins": 0.34592,
     "returnOnEquity": 0.18013,
     "revenueGrowth": 0.102,
     "sector": "Financial Services",
-    "trailingPE": 13.332634
+    "trailingPE": 12.705537
   },
   "KBR": {
     "_asof": "2026-12-05T03:03:33.287924+00:00",
@@ -9062,22 +9062,22 @@
     "trailingPE": 27.791788
   },
   "KLAC": {
-    "_asof": "2026-12-05T03:00:14.964689+00:00",
+    "_asof": "2026-12-12T11:21:34.850385+00:00",
     "beta": 1.513,
     "debtToEquity": 91.864,
-    "dividendYield": 0.6,
+    "dividendYield": 0.65,
     "earningsGrowth": 0.388,
-    "forwardPE": 20.545103,
+    "forwardPE": 19.985516,
     "freeCashflow": 2816840192,
     "grossMargins": 0.61465,
     "industry": "Semiconductor Equipment & Materials",
-    "marketCap": 189776478208,
-    "priceToSalesTrailing12Months": 13.082805,
+    "marketCap": 185150963712,
+    "priceToSalesTrailing12Months": 12.763931,
     "profitMargins": 0.3625,
     "returnOnEquity": 0.91382,
     "revenueGrowth": 0.289,
     "sector": "Technology",
-    "trailingPE": 31.732023
+    "trailingPE": 35.703518
   },
   "KMB": {
     "_asof": "2026-12-05T03:00:48.017408+00:00",
@@ -9170,22 +9170,22 @@
     "trailingPE": 67.87234
   },
   "KO": {
-    "_asof": "2026-12-05T03:00:08.938883+00:00",
+    "_asof": "2026-12-12T11:21:27.144841+00:00",
     "beta": 0.262,
     "debtToEquity": 107.449,
-    "dividendYield": 2.24,
+    "dividendYield": 2.25,
     "earningsGrowth": 0.083,
-    "forwardPE": 27.088217,
+    "forwardPE": 26.652405,
     "freeCashflow": 4349000192,
     "grossMargins": 0.62318003,
     "industry": "Beverages - Non-Alcoholic",
-    "marketCap": 411778088960,
-    "priceToSalesTrailing12Months": 8.06554,
+    "marketCap": 405153153024,
+    "priceToSalesTrailing12Months": 7.935777,
     "profitMargins": 0.28654,
     "returnOnEquity": 0.40592998,
     "revenueGrowth": 0.074,
     "sector": "Consumer Defensive",
-    "trailingPE": 28.235989
+    "trailingPE": 27.618767
   },
   "KR": {
     "_asof": "2026-12-05T03:01:10.688254+00:00",
@@ -9552,22 +9552,22 @@
     "trailingPE": 16.650385
   },
   "LIN": {
-    "_asof": "2026-12-05T03:00:13.457000+00:00",
+    "_asof": "2026-12-12T11:21:31.293006+00:00",
     "beta": 0.663,
     "debtToEquity": 65.135,
-    "dividendYield": 1.21,
+    "dividendYield": 1.27,
     "earningsGrowth": -0.105,
-    "forwardPE": 27.028658,
+    "forwardPE": 25.783823,
     "freeCashflow": 4192624896,
     "grossMargins": 0.47864,
     "industry": "Specialty Chemicals",
-    "marketCap": 242818580480,
-    "priceToSalesTrailing12Months": 6.7006617,
+    "marketCap": 231635304448,
+    "priceToSalesTrailing12Months": 6.3920555,
     "profitMargins": 0.19336,
     "returnOnEquity": 0.17723,
     "revenueGrowth": 0.092,
     "sector": "Basic Materials",
-    "trailingPE": 35.12085
+    "trailingPE": 33.50332
   },
   "LINE": {
     "_asof": "2026-12-05T03:03:59.234463+00:00",
@@ -9620,22 +9620,22 @@
     "trailingPE": 18.862745
   },
   "LLY": {
-    "_asof": "2026-12-05T03:00:04.941373+00:00",
+    "_asof": "2026-12-12T11:21:23.408388+00:00",
     "beta": 0.402,
     "debtToEquity": 122.925,
     "dividendYield": 0.5,
     "earningsGrowth": 0.163,
-    "forwardPE": 27.877607,
+    "forwardPE": 26.984919,
     "freeCashflow": 9343699968,
     "grossMargins": 0.83634,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 1268483227648,
-    "priceToSalesTrailing12Months": 14.670992,
+    "marketCap": 1224649736192,
+    "priceToSalesTrailing12Months": 14.164023,
     "profitMargins": 0.31898,
     "returnOnEquity": 0.86024004,
     "revenueGrowth": 0.386,
     "sector": "Healthcare",
-    "trailingPE": 46.22103
+    "trailingPE": 44.623825
   },
   "LLYVA": {
     "_asof": "2026-12-05T03:04:00.402383+00:00",
@@ -9824,22 +9824,22 @@
     "trailingPE": 82.31632
   },
   "LRCX": {
-    "_asof": "2026-12-05T03:00:12.035323+00:00",
+    "_asof": "2026-12-12T11:21:32.198626+00:00",
     "beta": 2.052,
     "debtToEquity": 26.857,
-    "dividendYield": 0.63,
+    "dividendYield": 0.72,
     "earningsGrowth": 0.766,
-    "forwardPE": 16.011538,
+    "forwardPE": 14.842247,
     "freeCashflow": 4548759552,
     "grossMargins": 0.51054,
     "industry": "Semiconductor Equipment & Materials",
-    "marketCap": 245462089728,
-    "priceToSalesTrailing12Months": 9.394623,
+    "marketCap": 227536486400,
+    "priceToSalesTrailing12Months": 8.708552,
     "profitMargins": 0.3234,
     "returnOnEquity": 0.7012,
     "revenueGrowth": 0.544,
     "sector": "Technology",
-    "trailingPE": 29.284649
+    "trailingPE": 27.14605
   },
   "LSCC": {
     "_asof": "2026-12-05T03:01:47.439947+00:00",
@@ -10018,22 +10018,22 @@
     "trailingPE": 7.3840575
   },
   "MA": {
-    "_asof": "2026-12-05T03:00:06.995154+00:00",
+    "_asof": "2026-12-12T11:21:25.594954+00:00",
     "beta": 0.752,
     "debtToEquity": 355.163,
     "dividendYield": 0.6,
     "earningsGrowth": 0.217,
-    "forwardPE": 28.84424,
+    "forwardPE": 28.503601,
     "freeCashflow": 16629250048,
     "grossMargins": 1.0,
     "industry": "Credit Services",
-    "marketCap": 581997953024,
-    "priceToSalesTrailing12Months": 16.038303,
+    "marketCap": 576134905856,
+    "priceToSalesTrailing12Months": 15.876734,
     "profitMargins": 0.46732,
     "returnOnEquity": 2.31366,
     "revenueGrowth": 0.14,
     "sector": "Financial Services",
-    "trailingPE": 34.95866
+    "trailingPE": 34.498177
   },
   "MAA": {
     "_asof": "2026-12-05T03:02:16.484565+00:00",
@@ -10153,20 +10153,20 @@
     "trailingPE": 73.57576
   },
   "MCD": {
-    "_asof": "2026-12-05T03:00:15.443412+00:00",
+    "_asof": "2026-12-12T11:21:32.639000+00:00",
     "beta": 0.399,
-    "dividendYield": 2.75,
+    "dividendYield": 2.72,
     "earningsGrowth": 0.104,
-    "forwardPE": 20.866951,
+    "forwardPE": 20.801432,
     "freeCashflow": 5669749760,
     "grossMargins": 0.5762,
     "industry": "Restaurants",
-    "marketCap": 200894578688,
-    "priceToSalesTrailing12Months": 7.2311053,
+    "marketCap": 200287600640,
+    "priceToSalesTrailing12Months": 7.2092576,
     "profitMargins": 0.32377,
     "revenueGrowth": 0.011,
     "sector": "Consumer Cyclical",
-    "trailingPE": 22.518988
+    "trailingPE": 22.450949
   },
   "MCHP": {
     "_asof": "2026-12-05T03:01:13.377964+00:00",
@@ -10361,22 +10361,22 @@
     "trailingPE": 13.010457
   },
   "META": {
-    "_asof": "2026-12-05T03:00:04.224645+00:00",
+    "_asof": "2026-12-12T11:21:22.900449+00:00",
     "beta": 1.258,
     "debtToEquity": 42.161,
-    "dividendYield": 0.33,
+    "dividendYield": 0.31,
     "earningsGrowth": 2.648,
-    "forwardPE": 17.596613,
+    "forwardPE": 19.33012,
     "freeCashflow": 16848499712,
     "grossMargins": 0.81034,
     "industry": "Internet Content & Information",
-    "marketCap": 1599440158720,
-    "priceToSalesTrailing12Months": 6.6200624,
+    "marketCap": 1757006921728,
+    "priceToSalesTrailing12Months": 7.272229,
     "profitMargins": 0.31145,
     "returnOnEquity": 0.32264,
     "revenueGrowth": 0.261,
     "sector": "Communication Services",
-    "trailingPE": 20.643353
+    "trailingPE": 23.096104
   },
   "MFP": {
     "_asof": "2026-12-05T03:04:00.657330+00:00",
@@ -10744,22 +10744,22 @@
     "trailingPE": 73.45066
   },
   "MRK": {
-    "_asof": "2026-12-05T03:00:09.397148+00:00",
+    "_asof": "2026-12-12T11:21:27.882418+00:00",
     "beta": 0.14,
     "debtToEquity": 119.928,
-    "dividendYield": 2.47,
+    "dividendYield": 2.53,
     "earningsGrowth": -0.12,
-    "forwardPE": 16.124985,
+    "forwardPE": 15.539407,
     "freeCashflow": 14024250368,
     "grossMargins": 0.75198,
     "industry": "Drug Manufacturers - General",
-    "marketCap": 356375920640,
-    "priceToSalesTrailing12Months": 5.289203,
+    "marketCap": 343088234496,
+    "priceToSalesTrailing12Months": 5.091992,
     "profitMargins": 0.03641,
     "returnOnEquity": 0.05057,
     "revenueGrowth": 0.047,
     "sector": "Healthcare",
-    "trailingPE": 146.0202
+    "trailingPE": 139.17
   },
   "MRNA": {
     "_asof": "2026-12-05T03:00:35.626377+00:00",
@@ -10831,21 +10831,21 @@
     "trailingPE": 94.94375
   },
   "MS": {
-    "_asof": "2026-12-05T03:00:16.226951+00:00",
+    "_asof": "2026-12-12T11:21:33.969140+00:00",
     "beta": 1.231,
     "debtToEquity": 489.762,
-    "dividendYield": 2.65,
+    "dividendYield": 2.84,
     "earningsGrowth": 0.082,
-    "forwardPE": 12.457728,
+    "forwardPE": 11.903391,
     "grossMargins": 0.87307,
     "industry": "Capital Markets",
-    "marketCap": 265561145344,
-    "priceToSalesTrailing12Months": 3.328084,
+    "marketCap": 253463199744,
+    "priceToSalesTrailing12Months": 3.1764693,
     "profitMargins": 0.25634,
     "returnOnEquity": 0.18035,
     "revenueGrowth": 0.108,
     "sector": "Financial Services",
-    "trailingPE": 13.4734335
+    "trailingPE": 12.859636
   },
   "MSA": {
     "_asof": "2026-12-05T03:03:11.953746+00:00",
@@ -10882,22 +10882,22 @@
     "trailingPE": 34.940243
   },
   "MSFT": {
-    "_asof": "2026-12-05T03:00:03.264525+00:00",
+    "_asof": "2026-12-12T11:21:21.783988+00:00",
     "beta": 1.057,
     "debtToEquity": 28.465,
-    "dividendYield": 0.84,
+    "dividendYield": 0.89,
     "earningsGrowth": 0.323,
-    "forwardPE": 18.573696,
+    "forwardPE": 18.175276,
     "freeCashflow": 2994125056,
     "grossMargins": 0.67657,
     "industry": "Software - Infrastructure",
-    "marketCap": 3341787594752,
-    "priceToSalesTrailing12Months": 9.64594,
+    "marketCap": 3266857140224,
+    "priceToSalesTrailing12Months": 9.429656,
     "profitMargins": 0.41169998,
     "returnOnEquity": 0.34221,
     "revenueGrowth": 0.188,
     "sector": "Technology",
-    "trailingPE": 23.486431
+    "trailingPE": 22.959812
   },
   "MSGK": {
     "_asof": "2026-12-05T03:03:30.186573+00:00",
@@ -11131,22 +11131,22 @@
     "trailingPE": 29.536703
   },
   "MU": {
-    "_asof": "2026-12-05T03:00:05.542011+00:00",
+    "_asof": "2026-12-12T11:21:24.134879+00:00",
     "beta": 2.46,
     "debtToEquity": 3.743,
     "dividendYield": 0.08,
     "earningsGrowth": 10.595,
-    "forwardPE": 3.5660942,
+    "forwardPE": 3.716985,
     "freeCashflow": 29140250624,
     "grossMargins": 0.80716,
     "industry": "Semiconductors",
-    "marketCap": 825188024320,
-    "priceToSalesTrailing12Months": 6.1956635,
+    "marketCap": 858861535232,
+    "priceToSalesTrailing12Months": 6.44849,
     "profitMargins": 0.63796,
     "returnOnEquity": 0.8826,
     "revenueGrowth": 3.793,
     "sector": "Technology",
-    "trailingPE": 9.781784
+    "trailingPE": 10.180949
   },
   "MUSA": {
     "_asof": "2026-12-05T03:02:54.648124+00:00",
@@ -11255,22 +11255,22 @@
     "trailingPE": 34.031376
   },
   "NEE": {
-    "_asof": "2026-12-05T03:00:17.036921+00:00",
+    "_asof": "2026-12-12T11:21:35.070479+00:00",
     "beta": 0.588,
     "debtToEquity": 153.254,
-    "dividendYield": 2.85,
+    "dividendYield": 3.11,
     "earningsGrowth": 0.932,
-    "forwardPE": 20.010895,
+    "forwardPE": 18.311934,
     "freeCashflow": -21211250688,
     "grossMargins": 0.60173,
     "industry": "Utilities - Regulated Electric",
-    "marketCap": 183388454912,
-    "priceToSalesTrailing12Months": 6.362132,
+    "marketCap": 167868383232,
+    "priceToSalesTrailing12Months": 5.823708,
     "profitMargins": 0.40370998,
     "returnOnEquity": 0.14064,
     "revenueGrowth": 0.016,
     "sector": "Utilities",
-    "trailingPE": 15.754955
+    "trailingPE": 14.5
   },
   "NEM": {
     "_asof": "2026-12-05T03:00:26.204419+00:00",
@@ -11343,22 +11343,22 @@
     "trailingPE": 10.488604
   },
   "NFLX": {
-    "_asof": "2026-12-05T03:00:13.003483+00:00",
+    "_asof": "2026-12-12T11:21:29.928269+00:00",
     "beta": 1.59,
     "debtToEquity": 59.857,
     "dividendYield": 0.0,
     "earningsGrowth": 0.475,
-    "forwardPE": 15.384085,
+    "forwardPE": 16.466106,
     "freeCashflow": 25475807232,
     "grossMargins": 0.50685,
     "industry": "Entertainment",
-    "marketCap": 238084784128,
-    "priceToSalesTrailing12Months": 4.7871027,
+    "marketCap": 254140514304,
+    "priceToSalesTrailing12Months": 5.1099305,
     "profitMargins": 0.29691,
     "returnOnEquity": 0.53463,
     "revenueGrowth": 0.118,
     "sector": "Communication Services",
-    "trailingPE": 16.757225
+    "trailingPE": 17.887283
   },
   "NI": {
     "_asof": "2026-12-05T03:01:42.888641+00:00",
@@ -11627,22 +11627,22 @@
     "trailingPE": 17.47355
   },
   "NVDA": {
-    "_asof": "2026-12-05T03:00:03.029783+00:00",
+    "_asof": "2026-12-12T11:21:22.008907+00:00",
     "beta": 2.318,
-    "debtToEquity": 14.306,
-    "dividendYield": 0.66,
+    "debtToEquity": 14.517,
+    "dividendYield": 0.78,
     "earningsGrowth": 1.077,
-    "forwardPE": 8.359389,
-    "freeCashflow": 99241377792,
+    "forwardPE": 7.658668,
+    "freeCashflow": 98337628160,
     "grossMargins": 0.74921,
     "industry": "Semiconductors",
-    "marketCap": 3351845011456,
-    "priceToSalesTrailing12Months": 9.2641535,
+    "marketCap": 3060719943680,
+    "priceToSalesTrailing12Months": 8.459515,
     "profitMargins": 0.62535,
     "returnOnEquity": 1.17364,
     "revenueGrowth": 1.032,
     "sector": "Technology",
-    "trailingPE": 14.909774
+    "trailingPE": 13.6981735
   },
   "NVR": {
     "_asof": "2026-12-05T03:02:09.580242+00:00",
@@ -12086,22 +12086,22 @@
     "trailingPE": 62.11513
   },
   "ORCL": {
-    "_asof": "2026-12-05T03:00:16.465164+00:00",
+    "_asof": "2026-12-12T11:21:35.298897+00:00",
     "beta": 1.813,
     "debtToEquity": 251.716,
-    "dividendYield": 1.86,
+    "dividendYield": 2.06,
     "earningsGrowth": 0.545,
-    "forwardPE": 8.818308,
+    "forwardPE": 8.802608,
     "freeCashflow": -45853626368,
     "grossMargins": 0.63957,
     "industry": "Software - Infrastructure",
-    "marketCap": 304038871040,
-    "priceToSalesTrailing12Months": 4.2359405,
+    "marketCap": 302978859008,
+    "priceToSalesTrailing12Months": 4.2211723,
     "profitMargins": 0.2636,
     "returnOnEquity": 0.41192,
     "revenueGrowth": 0.296,
     "sector": "Technology",
-    "trailingPE": 15.285266
+    "trailingPE": 15.231975
   },
   "ORI": {
     "_asof": "2026-12-05T03:02:48.353808+00:00",
@@ -12278,22 +12278,22 @@
     "trailingPE": 14.887804
   },
   "PANW": {
-    "_asof": "2026-12-05T03:00:08.710317+00:00",
+    "_asof": "2026-12-12T11:21:27.359472+00:00",
     "beta": 0.932,
     "debtToEquity": 9.461,
     "dividendYield": 0.0,
     "earningsGrowth": 0.213,
-    "forwardPE": 94.79935,
+    "forwardPE": 89.32296,
     "freeCashflow": 4480000000,
     "grossMargins": 0.68958,
     "industry": "Software - Infrastructure",
-    "marketCap": 383086788608,
-    "priceToSalesTrailing12Months": 30.767551,
+    "marketCap": 361092218880,
+    "priceToSalesTrailing12Months": 29.00106,
     "profitMargins": 0.03654,
     "returnOnEquity": 0.02438,
     "revenueGrowth": 0.392,
     "sector": "Technology",
-    "trailingPE": 818.614
+    "trailingPE": 771.6141
   },
   "PATH": {
     "_asof": "2026-12-05T03:03:38.811351+00:00",
@@ -12489,22 +12489,22 @@
     "trailingPE": 81.53653
   },
   "PEP": {
-    "_asof": "2026-12-05T03:00:16.786932+00:00",
+    "_asof": "2026-12-12T11:21:33.528673+00:00",
     "beta": 0.305,
     "debtToEquity": 230.716,
-    "dividendYield": 4.24,
+    "dividendYield": 4.42,
     "earningsGrowth": 0.174,
-    "forwardPE": 16.08238,
+    "forwardPE": 15.59399,
     "freeCashflow": 9044249600,
     "grossMargins": 0.54327,
     "industry": "Beverages - Non-Alcoholic",
-    "marketCap": 188289941504,
-    "priceToSalesTrailing12Months": 1.9166125,
+    "marketCap": 182566436864,
+    "priceToSalesTrailing12Months": 1.8583528,
     "profitMargins": 0.11091,
     "returnOnEquity": 0.52187,
     "revenueGrowth": 0.056,
     "sector": "Consumer Defensive",
-    "trailingPE": 17.379875
+    "trailingPE": 16.851572
   },
   "PFE": {
     "_asof": "2026-12-05T03:00:19.509505+00:00",
@@ -12561,22 +12561,22 @@
     "trailingPE": 44.486057
   },
   "PG": {
-    "_asof": "2026-12-05T03:00:08.002399+00:00",
+    "_asof": "2026-12-12T11:21:26.488841+00:00",
     "beta": 0.334,
     "debtToEquity": 70.343,
-    "dividendYield": 2.49,
+    "dividendYield": 2.52,
     "earningsGrowth": 0.008,
-    "forwardPE": 23.647255,
+    "forwardPE": 23.255594,
     "freeCashflow": 12652999680,
     "grossMargins": 0.50591,
     "industry": "Household & Personal Products",
-    "marketCap": 407651680256,
-    "priceToSalesTrailing12Months": 4.636515,
+    "marketCap": 401115512832,
+    "priceToSalesTrailing12Months": 4.562175,
     "profitMargins": 0.18229,
     "returnOnEquity": 0.29609,
     "revenueGrowth": 0.04,
     "sector": "Consumer Defensive",
-    "trailingPE": 26.487953
+    "trailingPE": 26.063253
   },
   "PGR": {
     "_asof": "2026-12-05T03:00:22.630664+00:00",
@@ -12719,38 +12719,38 @@
     "trailingPE": 19.006804
   },
   "PLTR": {
-    "_asof": "2026-12-05T03:00:08.243282+00:00",
+    "_asof": "2026-12-12T11:21:26.706094+00:00",
     "beta": 1.637,
     "debtToEquity": 1.986,
     "dividendYield": 0.0,
     "earningsGrowth": 1.444,
-    "forwardPE": 69.91238,
+    "forwardPE": 70.07774,
     "freeCashflow": 2652487680,
     "grossMargins": 0.84744,
     "industry": "Software - Infrastructure",
-    "marketCap": 428697812992,
-    "priceToSalesTrailing12Months": 58.820324,
+    "marketCap": 433299947520,
+    "priceToSalesTrailing12Months": 59.451767,
     "profitMargins": 0.50343,
     "returnOnEquity": 0.40907001,
     "revenueGrowth": 0.959,
     "sector": "Technology",
-    "trailingPE": 119.40939
+    "trailingPE": 118.30921
   },
   "PM": {
-    "_asof": "2026-12-05T03:00:10.355284+00:00",
+    "_asof": "2026-12-12T11:21:28.763196+00:00",
     "beta": 0.392,
-    "dividendYield": 3.4,
+    "dividendYield": 3.57,
     "earningsGrowth": -0.048,
-    "forwardPE": 21.161188,
+    "forwardPE": 19.92229,
     "freeCashflow": 11525125120,
     "grossMargins": 0.67697,
     "industry": "Tobacco",
-    "marketCap": 297110929408,
-    "priceToSalesTrailing12Months": 6.8874526,
+    "marketCap": 279716331520,
+    "priceToSalesTrailing12Months": 6.4842215,
     "profitMargins": 0.24825001,
     "revenueGrowth": 0.055,
     "sector": "Consumer Defensive",
-    "trailingPE": 27.827738
+    "trailingPE": 26.198542
   },
   "PNC": {
     "_asof": "2026-12-05T03:00:37.106602+00:00",
@@ -13193,21 +13193,21 @@
     "trailingPE": 43.409775
   },
   "QCOM": {
-    "_asof": "2026-12-05T03:00:17.553773+00:00",
+    "_asof": "2026-12-12T11:21:36.189757+00:00",
     "beta": 1.728,
     "debtToEquity": 52.604,
-    "dividendYield": 2.18,
-    "forwardPE": 13.338516,
+    "dividendYield": 2.36,
+    "forwardPE": 12.818052,
     "freeCashflow": 9107125248,
     "grossMargins": 0.53103,
     "industry": "Semiconductors",
-    "marketCap": 173307904000,
-    "priceToSalesTrailing12Months": 4.0192,
+    "marketCap": 166545489920,
+    "priceToSalesTrailing12Months": 3.8623722,
     "profitMargins": 0.31605,
     "returnOnEquity": 0.52814996,
     "revenueGrowth": -0.084,
     "sector": "Technology",
-    "trailingPE": 12.753544
+    "trailingPE": 11.927202
   },
   "QGEN": {
     "_asof": "2026-12-05T03:02:39.216879+00:00",
@@ -13999,22 +13999,22 @@
     "trailingPE": 34.95132
   },
   "RTX": {
-    "_asof": "2026-12-05T03:00:10.850591+00:00",
+    "_asof": "2026-12-12T11:21:28.985568+00:00",
     "beta": 0.286,
     "debtToEquity": 54.758,
     "dividendYield": 1.42,
     "earningsGrowth": 0.34,
-    "forwardPE": 25.490538,
+    "forwardPE": 25.45347,
     "freeCashflow": 8301749760,
     "grossMargins": 0.21096,
     "industry": "Aerospace & Defense",
-    "marketCap": 278335586304,
-    "priceToSalesTrailing12Months": 2.8997216,
+    "marketCap": 278038708224,
+    "priceToSalesTrailing12Months": 2.8966289,
     "profitMargins": 0.08754,
     "returnOnEquity": 0.1285,
     "revenueGrowth": 0.111,
     "sector": "Industrials",
-    "trailingPE": 32.73968
+    "trailingPE": 33.17874
   },
   "RVMD": {
     "_asof": "2026-12-05T03:01:13.604387+00:00",
@@ -15590,22 +15590,22 @@
     "sector": "Utilities"
   },
   "TMO": {
-    "_asof": "2026-12-05T03:00:12.257875+00:00",
+    "_asof": "2026-12-12T11:21:29.702656+00:00",
     "beta": 0.841,
     "debtToEquity": 75.362,
-    "dividendYield": 0.27,
+    "dividendYield": 0.28,
     "earningsGrowth": 0.087,
-    "forwardPE": 25.40516,
+    "forwardPE": 24.163568,
     "freeCashflow": 6441625088,
     "grossMargins": 0.41259998,
     "industry": "Diagnostics & Research",
-    "marketCap": 261554552832,
-    "priceToSalesTrailing12Months": 5.5237384,
+    "marketCap": 248742133760,
+    "priceToSalesTrailing12Months": 5.2531548,
     "profitMargins": 0.14935,
     "returnOnEquity": 0.13379,
     "revenueGrowth": 0.091,
     "sector": "Healthcare",
-    "trailingPE": 37.232067
+    "trailingPE": 35.40823
   },
   "TMUS": {
     "_asof": "2026-12-05T03:00:39.306267+00:00",
@@ -15855,22 +15855,22 @@
     "trailingPE": 20.10215
   },
   "TSLA": {
-    "_asof": "2026-12-05T03:00:04.700203+00:00",
+    "_asof": "2026-12-12T11:21:23.628572+00:00",
     "beta": 1.713,
     "debtToEquity": 18.295,
     "dividendYield": 0.0,
     "earningsGrowth": -0.436,
-    "forwardPE": 190.18442,
+    "forwardPE": 161.2802,
     "freeCashflow": 5210999808,
     "grossMargins": 0.19285999,
     "industry": "Auto Manufacturers",
-    "marketCap": 1623200104448,
-    "priceToSalesTrailing12Months": 15.672493,
+    "marketCap": 1380184621056,
+    "priceToSalesTrailing12Months": 13.326104,
     "profitMargins": 0.031070001,
     "returnOnEquity": 0.03844,
     "revenueGrowth": -0.002,
     "sector": "Consumer Cyclical",
-    "trailingPE": 451.2637
+    "trailingPE": 387.9667
   },
   "TSN": {
     "_asof": "2026-12-05T03:01:57.458321+00:00",
@@ -16031,22 +16031,22 @@
     "trailingPE": 22.904127
   },
   "TXN": {
-    "_asof": "2026-12-05T03:00:11.809003+00:00",
+    "_asof": "2026-12-12T11:21:30.147396+00:00",
     "beta": 1.393,
     "debtToEquity": 70.654,
-    "dividendYield": 2.06,
+    "dividendYield": 2.2,
     "earningsGrowth": 0.77,
-    "forwardPE": 23.993893,
+    "forwardPE": 23.43117,
     "freeCashflow": 4778625024,
     "grossMargins": 0.60243,
     "industry": "Semiconductors",
-    "marketCap": 257856847872,
-    "priceToSalesTrailing12Months": 12.417262,
+    "marketCap": 252063547392,
+    "priceToSalesTrailing12Months": 12.138282,
     "profitMargins": 0.34252998,
     "returnOnEquity": 0.39723998,
     "revenueGrowth": 0.277,
     "sector": "Technology",
-    "trailingPE": 36.600517
+    "trailingPE": 35.77821
   },
   "TXRH": {
     "_asof": "2026-12-05T03:02:19.468894+00:00",
@@ -16279,22 +16279,22 @@
     "trailingPE": 24.558674
   },
   "UNH": {
-    "_asof": "2026-12-05T03:00:09.855761+00:00",
+    "_asof": "2026-12-12T11:21:28.325750+00:00",
     "beta": 0.557,
     "debtToEquity": 70.426,
-    "dividendYield": 2.56,
+    "dividendYield": 2.72,
     "earningsGrowth": 0.761,
-    "forwardPE": 15.432828,
+    "forwardPE": 14.565512,
     "freeCashflow": 26501249024,
     "grossMargins": 0.20048,
     "industry": "Healthcare Plans",
-    "marketCap": 324503535616,
-    "priceToSalesTrailing12Months": 0.7210244,
+    "marketCap": 306161975296,
+    "priceToSalesTrailing12Months": 0.68027073,
     "profitMargins": 0.03529,
     "returnOnEquity": 0.15773,
     "revenueGrowth": -0.004,
     "sector": "Healthcare",
-    "trailingPE": 20.671232
+    "trailingPE": 19.502853
   },
   "UNM": {
     "_asof": "2026-12-05T03:02:19.921065+00:00",
@@ -16314,22 +16314,22 @@
     "trailingPE": 54.78231
   },
   "UNP": {
-    "_asof": "2026-12-05T03:00:18.029410+00:00",
+    "_asof": "2026-12-12T11:21:35.526355+00:00",
     "beta": 0.842,
     "debtToEquity": 141.303,
-    "dividendYield": 1.88,
+    "dividendYield": 1.98,
     "earningsGrowth": 0.159,
-    "forwardPE": 20.99755,
+    "forwardPE": 19.822031,
     "freeCashflow": 5069624832,
     "grossMargins": 0.55768,
     "industry": "Railroads",
-    "marketCap": 179606241280,
-    "priceToSalesTrailing12Months": 6.8128147,
+    "marketCap": 170312171520,
+    "priceToSalesTrailing12Months": 6.460273,
     "profitMargins": 0.28897,
     "returnOnEquity": 0.38747,
     "revenueGrowth": 0.153,
     "sector": "Industrials",
-    "trailingPE": 23.575663
+    "trailingPE": 22.355696
   },
   "UPS": {
     "_asof": "2026-12-05T03:00:36.182072+00:00",
@@ -16435,22 +16435,22 @@
     "sector": "Financial Services"
   },
   "V": {
-    "_asof": "2026-12-05T03:00:06.056908+00:00",
+    "_asof": "2026-12-12T11:21:24.352853+00:00",
     "beta": 0.768,
     "debtToEquity": 63.568,
     "dividendYield": 0.73,
     "earningsGrowth": 0.219,
-    "forwardPE": 25.14352,
+    "forwardPE": 25.063358,
     "freeCashflow": 20983375872,
     "grossMargins": 0.97678,
     "industry": "Credit Services",
-    "marketCap": 804103847936,
-    "priceToSalesTrailing12Months": 17.517458,
+    "marketCap": 800530038784,
+    "priceToSalesTrailing12Months": 17.439602,
     "profitMargins": 0.51203996,
     "returnOnEquity": 0.63507,
     "revenueGrowth": 0.132,
     "sector": "Financial Services",
-    "trailingPE": 34.98133
+    "trailingPE": 34.853897
   },
   "VEEV": {
     "_asof": "2026-12-05T03:01:08.748296+00:00",
@@ -16919,22 +16919,22 @@
     "trailingPE": 355.5
   },
   "VZ": {
-    "_asof": "2026-12-05T03:00:15.708896+00:00",
+    "_asof": "2026-12-12T11:21:32.860280+00:00",
     "beta": 0.238,
     "debtToEquity": 182.021,
-    "dividendYield": 5.97,
+    "dividendYield": 5.9,
     "earningsGrowth": 0.068,
-    "forwardPE": 9.130879,
+    "forwardPE": 9.026978,
     "freeCashflow": 15992750080,
     "grossMargins": 0.59781,
     "industry": "Telecom Services",
-    "marketCap": 200805793792,
-    "priceToSalesTrailing12Months": 1.4406351,
+    "marketCap": 198650593280,
+    "priceToSalesTrailing12Months": 1.425173,
     "profitMargins": 0.1178,
     "returnOnEquity": 0.15787,
     "revenueGrowth": 0.015,
     "sector": "Communication Services",
-    "trailingPE": 12.359694
+    "trailingPE": 12.164974
   },
   "W": {
     "_asof": "2026-12-05T03:02:37.045438+00:00",
@@ -17107,22 +17107,22 @@
     "trailingPE": 21.694546
   },
   "WELL": {
-    "_asof": "2026-12-05T03:00:17.296520+00:00",
+    "_asof": "2026-12-12T11:21:34.186542+00:00",
     "beta": 0.769,
     "debtToEquity": 42.494,
-    "dividendYield": 1.36,
+    "dividendYield": 1.35,
     "earningsGrowth": 0.303,
-    "forwardPE": 85.41513,
+    "forwardPE": 84.47732,
     "freeCashflow": 8672651264,
     "grossMargins": 0.3923,
     "industry": "REIT - Healthcare Facilities",
-    "marketCap": 186417594368,
-    "priceToSalesTrailing12Months": 13.515082,
+    "marketCap": 184370839552,
+    "priceToSalesTrailing12Months": 13.366694,
     "profitMargins": 0.12083,
     "returnOnEquity": 0.0392,
     "revenueGrowth": 0.384,
     "sector": "Real Estate",
-    "trailingPE": 107.67374
+    "trailingPE": 106.49153
   },
   "WEX": {
     "_asof": "2026-12-05T03:03:13.095763+00:00",
@@ -17143,20 +17143,20 @@
     "trailingPE": 16.645689
   },
   "WFC": {
-    "_asof": "2026-12-05T03:00:13.230584+00:00",
+    "_asof": "2026-12-12T11:21:31.520407+00:00",
     "beta": 0.917,
-    "dividendYield": 2.47,
+    "dividendYield": 2.65,
     "earningsGrowth": 0.127,
-    "forwardPE": 10.086092,
+    "forwardPE": 9.462831,
     "grossMargins": 0.0,
     "industry": "Banks - Diversified",
-    "marketCap": 241919115264,
-    "priceToSalesTrailing12Months": 2.9107604,
+    "marketCap": 226969911296,
+    "priceToSalesTrailing12Months": 2.7308922,
     "profitMargins": 0.2764,
     "returnOnEquity": 0.1291,
     "revenueGrowth": 0.004,
     "sector": "Financial Services",
-    "trailingPE": 11.302944
+    "trailingPE": 10.604488
   },
   "WFRD": {
     "_asof": "2026-12-05T03:03:23.806911+00:00",
@@ -17297,22 +17297,22 @@
     "trailingPE": 21.301418
   },
   "WMT": {
-    "_asof": "2026-12-05T03:00:06.768159+00:00",
+    "_asof": "2026-12-12T11:21:25.239391+00:00",
     "beta": 0.508,
     "debtToEquity": 77.307,
-    "dividendYield": 0.79,
+    "dividendYield": 0.8,
     "earningsGrowth": -0.195,
-    "forwardPE": 39.265247,
+    "forwardPE": 38.482277,
     "freeCashflow": 4599124992,
     "grossMargins": 0.2492,
     "industry": "Discount Stores",
-    "marketCap": 1003745312768,
-    "priceToSalesTrailing12Months": 1.3469856,
+    "marketCap": 983236411392,
+    "priceToSalesTrailing12Months": 1.3194634,
     "profitMargins": 0.02802,
     "returnOnEquity": 0.20552999,
     "revenueGrowth": 0.052,
     "sector": "Consumer Defensive",
-    "trailingPE": 45.927536
+    "trailingPE": 47.212925
   },
   "WPC": {
     "_asof": "2026-12-05T03:02:09.105477+00:00",
@@ -17628,22 +17628,22 @@
     "trailingPE": 19.058275
   },
   "XOM": {
-    "_asof": "2026-12-05T03:00:06.321226+00:00",
+    "_asof": "2026-12-12T11:21:24.577271+00:00",
     "beta": 0.193,
     "debtToEquity": 12.568,
-    "dividendYield": 2.65,
+    "dividendYield": 2.81,
     "earningsGrowth": 1.114,
-    "forwardPE": 12.99935,
+    "forwardPE": 12.403602,
     "freeCashflow": 28318750720,
     "grossMargins": 0.29808,
     "industry": "Oil & Gas Integrated",
-    "marketCap": 662057844736,
-    "priceToSalesTrailing12Months": 1.705315,
+    "marketCap": 622244593664,
+    "priceToSalesTrailing12Months": 1.6027648,
     "profitMargins": 0.10463,
     "returnOnEquity": 0.15528,
     "revenueGrowth": 0.326,
     "sector": "Energy",
-    "trailingPE": 16.69753
+    "trailingPE": 15.693415
   },
   "XP": {
     "_asof": "2026-12-05T03:03:15.687061+00:00",
