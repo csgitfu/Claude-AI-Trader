@@ -1,0 +1,1036 @@
+Ticker,Name,Sector,Asset Class
+AAPL,APPLE,Information Technology,Equity
+MSFT,MICROSOFT,Information Technology,Equity
+NVDA,NVIDIA CORP,Information Technology,Equity
+AMZN,AMAZON.COM INC,Consumer Discretionary,Equity
+AVGO,BROADCOM INC,Information Technology,Equity
+GOOGL,ALPHABET CLASS A,Communication,Equity
+META,META PLATFORMS CLASS A,Communication,Equity
+GOOG,ALPHABET CLASS C,Communication,Equity
+TSLA,TESLA INC,Consumer Discretionary,Equity
+BRK B,BERKSHIRE HATHAWAY INC CLASS B,Financials,Equity
+LLY,ELI LILLY,Health Care,Equity
+MU,MICRON TECHNOLOGY INC,Information Technology,Equity
+JPM,JPMORGAN CHASE & CO,Financials,Equity
+AMD,ADVANCED MICRO DEVICES,Information Technology,Equity
+V,VISA CLASS A,Financials,Equity
+XOM,EXXONMOBIL HOLDINGS CORP,Energy,Equity
+JNJ,JOHNSON & JOHNSON,Health Care,Equity
+WMT,WALMART,Consumer Staples,Equity
+MA,MASTERCARD CLASS A,Financials,Equity
+CSCO,CISCO SYSTEMS INC,Information Technology,Equity
+ABBV,ABBVIE,Health Care,Equity
+COST,COSTCO WHOLESALE CORP,Consumer Staples,Equity
+PLTR,PALANTIR TECHNOLOGIES CLASS A,Information Technology,Equity
+SPCX,SPACE EXPLORATION TECHNOLOGIES COR,Communication,Equity
+PG,PROCTER & GAMBLE,Consumer Staples,Equity
+PANW,PALO ALTO NETWORKS,Information Technology,Equity
+CVX,CHEVRON,Energy,Equity
+GE,GE AEROSPACE,Industrials,Equity
+KO,COCA-COLA,Consumer Staples,Equity
+MRK,MERCK & CO,Health Care,Equity
+HD,HOME DEPOT INC,Consumer Discretionary,Equity
+UNH,UNITEDHEALTH GROUP,Health Care,Equity
+BAC,BANK OF AMERICA,Financials,Equity
+PM,PHILIP MORRIS INTERNATIONAL,Consumer Staples,Equity
+RTX,RTX,Industrials,Equity
+TMO,THERMO FISHER SCIENTIFIC,Health Care,Equity
+CAT,CATERPILLAR INC,Industrials,Equity
+NFLX,NETFLIX,Communication,Equity
+IBM,INTERNATIONAL BUSINESS MACHINES CO,Information Technology,Equity
+TXN,TEXAS INSTRUMENT,Information Technology,Equity
+INTC,INTEL CORPORATION,Information Technology,Equity
+CRWD,CROWDSTRIKE HOLDINGS CLASS A,Information Technology,Equity
+AMGN,AMGEN,Health Care,Equity
+ANET,ARISTA NETWORKS,Information Technology,Equity
+WFC,WELLS FARGO,Financials,Equity
+DIS,WALT DISNEY,Communication,Equity
+AMAT,APPLIED MATERIAL,Information Technology,Equity
+LIN,LINDE PLC,Materials,Equity
+GS,GOLDMAN SACHS GROUP,Financials,Equity
+LRCX,LAM RESEARCH,Information Technology,Equity
+ORCL,ORACLE,Information Technology,Equity
+SHOP,SHOPIFY SUBORDINATE VOTING CLASS A,Information Technology,Equity
+GEV,GE VERNOVA,Industrials,Equity
+VZ,VERIZON COMMUNICATIONS INC,Communication,Equity
+MCD,MCDONALDS CORP,Consumer Discretionary,Equity
+GILD,GILEAD SCIENCES INC,Health Care,Equity
+WELL,WELLTOWER,Real Estate,Equity
+PEP,PEPSICO,Consumer Staples,Equity
+APH,AMPHENOL CORP CLASS A,Information Technology,Equity
+MS,MORGAN STANLEY,Financials,Equity
+ABT,ABBOTT LABORATORIES,Health Care,Equity
+C,CITIGROUP,Financials,Equity
+KLAC,KLA,Information Technology,Equity
+QCOM,QUALCOMM,Information Technology,Equity
+NEE,NEXTERA ENERGY,Utilities,Equity
+ADI,ANALOG DEVICES,Information Technology,Equity
+BLK,BLACKROCK,Financials,Equity
+UNP,UNION PACIFIC,Industrials,Equity
+COP,CONOCOPHILLIPS,Energy,Equity
+AXP,AMERICAN EXPRESS,Financials,Equity
+T,AT&T,Communication,Equity
+DE,DEERE,Industrials,Equity
+SCHW,CHARLES SCHWAB,Financials,Equity
+TJX,TJX,Consumer Discretionary,Equity
+ANT,ANTHROPIC CLASS A,Information Technology,Equity
+PFE,PFIZER,Health Care,Equity
+DHR,DANAHER,Health Care,Equity
+ISRG,INTUITIVE SURGICAL,Health Care,Equity
+MRVL,MARVELL TECHNOLOGY,Information Technology,Equity
+SPGI,S&P GLOBAL,Financials,Equity
+WDC,WESTERN DIGITAL,Information Technology,Equity
+PGR,PROGRESSIVE,Financials,Equity
+VRTX,VERTEX PHARMACEUTICALS,Health Care,Equity
+ACN,ACCENTURE PLC CLASS A,Information Technology,Equity
+ETN,EATON PLC,Industrials,Equity
+MO,ALTRIA GROUP,Consumer Staples,Equity
+MCK,MCKESSON CORP,Health Care,Equity
+NET,CLOUDFLARE INC CLASS A,Information Technology,Equity
+LMT,LOCKHEED MARTIN,Industrials,Equity
+PLD,PROLOGIS REIT,Real Estate,Equity
+ADP,AUTOMATIC DATA PROCESSING,Industrials,Equity
+CB,CHUBB,Financials,Equity
+CRM,SALESFORCE,Information Technology,Equity
+BA,BOEING,Industrials,Equity
+LOW,LOWES COMPANIES INC,Consumer Discretionary,Equity
+FTNT,FORTINET INC,Information Technology,Equity
+SBUX,STARBUCKS,Consumer Discretionary,Equity
+APP,APPLOVIN CLASS A,Communication,Equity
+UBER,UBER TECHNOLOGIES,Industrials,Equity
+PH,PARKER-HANNIFIN CORP,Industrials,Equity
+MDT,MEDTRONIC PLC,Health Care,Equity
+BMY,BRISTOL MYERS SQUIBB,Health Care,Equity
+CME,CME GROUP CLASS A,Financials,Equity
+BKNG,BOOKING HOLDINGS,Consumer Discretionary,Equity
+NEM,NEWMONT,Materials,Equity
+SO,SOUTHERN,Utilities,Equity
+DELL,DELL TECHNOLOGIES INC CLASS C,Information Technology,Equity
+EQIX,EQUINIX REIT,Real Estate,Equity
+REGN,REGENERON PHARMACEUTICALS INC,Health Care,Equity
+SYK,STRYKER,Health Care,Equity
+CVS,CVS HEALTH,Health Care,Equity
+MPC,MARATHON PETROLEUM,Energy,Equity
+SNOW,SNOWFLAKE,Information Technology,Equity
+MRSH,MARSH INC,Financials,Equity
+ICE,INTERCONTINENTAL EXCHANGE INC,Financials,Equity
+COF,CAPITAL ONE FINANCIAL CORP,Financials,Equity
+VLO,VALERO ENERGY CORP,Energy,Equity
+DUK,DUKE ENERGY CORP,Utilities,Equity
+PWR,QUANTA SERVICES INC,Industrials,Equity
+HWM,HOWMET AEROSPACE,Industrials,Equity
+ESH7,S&P500 EMINI MAR 27,Cash and/or Derivatives,Futures
+SPOT,SPOTIFY TECHNOLOGY,Communication,Equity
+PSX,PHILLIPS 66,Energy,Equity
+GD,GENERAL DYNAMICS,Industrials,Equity
+SNDK,SANDISK CORP,Information Technology,Equity
+CMCSA,COMCAST CLASS A,Communication,Equity
+MMM,3M,Industrials,Equity
+BNY,BANK OF NEW YORK MELLON CORP,Financials,Equity
+AMT,AMERICAN TOWER REIT,Real Estate,Equity
+MSI,MOTOROLA SOLUTIONS,Information Technology,Equity
+EMR,EMERSON ELECTRIC,Industrials,Equity
+CSX,CSX,Industrials,Equity
+WMB,WILLIAMS,Energy,Equity
+MRNA,MODERNA,Health Care,Equity
+WM,WASTE MANAGEMENT,Industrials,Equity
+CEG,CONSTELLATION ENERGY CORP,Utilities,Equity
+TT,TRANE TECHNOLOGIES PLC,Industrials,Equity
+BX,BLACKSTONE,Financials,Equity
+MAR,MARRIOTT INTERNATIONAL CLASS A,Consumer Discretionary,Equity
+UPS,UNITED PARCEL SERVICE INC CLASS B,Industrials,Equity
+JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,Equity
+GLW,CORNING,Information Technology,Equity
+ELV,ELEVANCE HEALTH,Health Care,Equity
+USB,US BANCORP,Financials,Equity
+TMUS,T MOBILE US INC,Communication,Equity
+NOW,SERVICENOW,Information Technology,Equity
+ADBE,ADOBE INC,Information Technology,Equity
+MDLZ,MONDELEZ INTERNATIONAL CLASS A,Consumer Staples,Equity
+PNC,PNC FINANCIAL SERVICES GROUP,Financials,Equity
+ITW,ILLINOIS TOOL INC,Industrials,Equity
+SNPS,SYNOPSYS,Information Technology,Equity
+SHW,SHERWIN WILLIAMS,Materials,Equity
+TRV,TRAVELERS COMPANIES,Financials,Equity
+HLT,HILTON WORLDWIDE HOLDINGS,Consumer Discretionary,Equity
+NOC,NORTHROP GRUMMAN CORP,Industrials,Equity
+EOG,EOG RESOURCES,Energy,Equity
+CTAS,CINTAS,Industrials,Equity
+CDNS,CADENCE DESIGN SYSTEMS,Information Technology,Equity
+GM,GENERAL MOTORS,Consumer Discretionary,Equity
+CL,COLGATE-PALMOLIVE,Consumer Staples,Equity
+ECL,ECOLAB,Materials,Equity
+ABNB,AIRBNB CLASS A,Consumer Discretionary,Equity
+NSC,NORFOLK SOUTHERN CORP,Industrials,Equity
+HON,HONEYWELL INTERNATIONAL INC,Industrials,Equity
+RCL,ROYAL CARIBBEAN GROUP,Consumer Discretionary,Equity
+INTU,INTUIT,Information Technology,Equity
+FCX,FREEPORT MCMORAN INC,Materials,Equity
+AJG,ARTHUR J GALLAGHER,Financials,Equity
+MCO,MOODYS CORP,Financials,Equity
+HCA,HCA HEALTHCARE,Health Care,Equity
+ORLY,OREILLY AUTOMOTIVE INC,Consumer Discretionary,Equity
+SPG,SIMON PROPERTY GROUP REIT INC,Real Estate,Equity
+TGT,TARGET CORP,Consumer Staples,Equity
+TDG,TRANSDIGM GROUP,Industrials,Equity
+VRT,VERTIV HOLDINGS CLASS A,Industrials,Equity
+URI,UNITED RENTALS,Industrials,Equity
+CI,CIGNA,Health Care,Equity
+SLB,SLB,Energy,Equity
+AEP,AMERICAN ELECTRIC POWER INC,Utilities,Equity
+XTSLA,BLK CSH FND TREASURY SL AGENCY,Cash and/or Derivatives,Money Market
+BSX,BOSTON SCIENTIFIC CORP,Health Care,Equity
+AON,AON PLC CLASS A,Financials,Equity
+MPWR,MONOLITHIC POWER SYSTEMS,Information Technology,Equity
+HPE,HEWLETT PACKARD ENTERPRISE,Information Technology,Equity
+TRGP,TARGA RESOURCES,Energy,Equity
+FDX,FEDEX CORP,Industrials,Equity
+COR,CENCORA,Health Care,Equity
+DASH,DOORDASH CLASS A,Consumer Discretionary,Equity
+KMI,KINDER MORGAN,Energy,Equity
+ALL,ALLSTATE,Financials,Equity
+DLR,DIGITAL REALTY TRUST REIT,Real Estate,Equity
+DDOG,DATADOG INC CLASS A,Information Technology,Equity
+APD,AIR PRODUCTS AND CHEMICALS INC,Materials,Equity
+CAH,CARDINAL HEALTH,Health Care,Equity
+KKR,KKR AND CO INC,Financials,Equity
+LNG,CHENIERE ENERGY,Energy,Equity
+CMI,CUMMINS,Industrials,Equity
+KMB,KIMBERLY CLARK,Consumer Staples,Equity
+GWW,WW GRAINGER INC,Industrials,Equity
+MNST,MONSTER BEVERAGE,Consumer Staples,Equity
+ROST,ROSS STORES,Consumer Discretionary,Equity
+NUE,NUCOR,Materials,Equity
+EW,EDWARDS LIFESCIENCES CORP,Health Care,Equity
+FAST,FASTENAL,Industrials,Equity
+OKE,ONEOK,Energy,Equity
+CRH,CRH PUBLIC LIMITED PLC,Materials,Equity
+BE,BLOOM ENERGY CLASS A,Industrials,Equity
+D,DOMINION ENERGY,Utilities,Equity
+HOOD,ROBINHOOD MARKETS CLASS A,Financials,Equity
+IDXX,IDEXX LABORATORIES,Health Care,Equity
+BDX,BECTON DICKINSON,Health Care,Equity
+LITE,LUMENTUM HOLDINGS,Information Technology,Equity
+O,REALTY INCOME REIT,Real Estate,Equity
+CVNA,CARVANA CLASS A,Consumer Discretionary,Equity
+PCAR,PACCAR INC,Industrials,Equity
+AME,AMETEK,Industrials,Equity
+HONA,HONEYWELL AEROSPACE INC,Industrials,Equity
+PSA,PUBLIC STORAGE REIT,Real Estate,Equity
+VMRK,VIVMARK RESIDENTIAL,Real Estate,Equity
+KEYS,KEYSIGHT TECHNOLOGIES,Information Technology,Equity
+A,AGILENT TECHNOLOGIES,Health Care,Equity
+HUM,HUMANA,Health Care,Equity
+SRE,SEMPRA,Utilities,Equity
+DAL,DELTA AIR LINES,Industrials,Equity
+AFL,AFLAC INC,Financials,Equity
+TFC,TRUIST FINANCIAL,Financials,Equity
+XEL,XCEL ENERGY,Utilities,Equity
+LHX,L3HARRIS TECHNOLOGIES,Industrials,Equity
+NDAQ,NASDAQ INC,Financials,Equity
+ETR,ENTERGY,Utilities,Equity
+APO,APOLLO GLOBAL MANAGEMENT,Financials,Equity
+VST,VISTRA,Utilities,Equity
+F,FORD MOTOR CO,Consumer Discretionary,Equity
+AZO,AUTOZONE,Consumer Discretionary,Equity
+RSG,REPUBLIC SERVICES,Industrials,Equity
+RBLX,ROBLOX CLASS A,Communication,Equity
+VTR,VENTAS REIT,Real Estate,Equity
+MET,METLIFE,Financials,Equity
+WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIE,Industrials,Equity
+BKR,BAKER HUGHES CLASS A,Energy,Equity
+COHR,COHERENT,Information Technology,Equity
+WAT,WATERS CORP,Health Care,Equity
+PYPL,PAYPAL HOLDINGS,Financials,Equity
+DVN,DEVON ENERGY,Energy,Equity
+GRMN,GARMIN,Consumer Discretionary,Equity
+CMG,CHIPOTLE MEXICAN GRILL,Consumer Discretionary,Equity
+NU,NU HOLDINGS CLASS A,Financials,Equity
+FERG,FERGUSON ENTERPRISES,Industrials,Equity
+TEVA,TEVA PHARMACEUTICAL INDUSTRIES,Health Care,Equity
+EXC,EXELON,Utilities,Equity
+ADSK,AUTODESK,Information Technology,Equity
+YUM,YUM BRANDS,Consumer Discretionary,Equity
+VYLR,VYLOR,Consumer Staples,Equity
+IQV,IQVIA HOLDINGS INC,Health Care,Equity
+KDP,KEURIG DR PEPPER INC,Consumer Staples,Equity
+MSCI,MSCI,Financials,Equity
+BIIB,BIOGEN,Health Care,Equity
+ROK,ROCKWELL AUTOMATION,Industrials,Equity
+ROP,ROPER TECHNOLOGIES,Information Technology,Equity
+P,EVERPURE INC CLASS A,Information Technology,Equity
+ED,CONSOLIDATED EDISON,Utilities,Equity
+NTRA,NATERA,Health Care,Equity
+WCN,WASTE CONNECTIONS,Industrials,Equity
+FITB,FIFTH THIRD BANCORP,Financials,Equity
+AMP,AMERIPRISE FINANCE,Financials,Equity
+STT,STATE STREET CORP,Financials,Equity
+NTAP,NETAPP INC,Information Technology,Equity
+VEEV,VEEVA SYSTEMS CLASS A,Health Care,Equity
+FIX,COMFORT SYSTEMS USA,Industrials,Equity
+AIG,AMERICAN INTERNATIONAL GROUP INC,Financials,Equity
+USD,USD CASH,Cash and/or Derivatives,Cash
+CBRE,CBRE GROUP CLASS A,Real Estate,Equity
+NKE,NIKE INC CLASS B,Consumer Discretionary,Equity
+EBAY,EBAY,Consumer Discretionary,Equity
+CCI,CROWN CASTLE,Real Estate,Equity
+CARR,CARRIER GLOBAL,Industrials,Equity
+WEC,WEC ENERGY GROUP,Utilities,Equity
+SYY,SYSCO HOLDINGS,Consumer Staples,Equity
+TTWO,TAKE TWO INTERACTIVE SOFTWARE,Communication,Equity
+CBOE,CBOE GLOBAL MARKETS,Financials,Equity
+AU,ANGLOGOLD ASHANTI PLC,Materials,Equity
+CCL,CARNIVAL CORP LTD,Consumer Discretionary,Equity
+XYZ,BLOCK CLASS A,Financials,Equity
+OKTA,OKTA CLASS A,Information Technology,Equity
+OXY,OCCIDENTAL PETROLEUM,Energy,Equity
+PEG,PUBLIC SERVICE ENTERPRISE GROUP,Utilities,Equity
+CIEN,CIENA,Information Technology,Equity
+FANG,DIAMONDBACK ENERGY,Energy,Equity
+PRU,PRUDENTIAL FINANCIAL,Financials,Equity
+KR,KROGER,Consumer Staples,Equity
+INSM,INSMED INC,Health Care,Equity
+VMC,VULCAN MATERIALS,Materials,Equity
+IBKR,INTERACTIVE BROKERS GROUP INC CLAS,Financials,Equity
+PAYX,PAYCHEX,Industrials,Equity
+GEHC,GE HEALTHCARE TECHNOLOGIES,Health Care,Equity
+MCHP,MICROCHIP TECHNOLOGY INC,Information Technology,Equity
+ILMN,ILLUMINA,Health Care,Equity
+UAL,UNITED AIRLINES HOLDINGS,Industrials,Equity
+RVMD,REVOLUTION MEDICINES,Health Care,Equity
+HIG,HARTFORD INSURANCE GROUP,Financials,Equity
+ZTS,ZOETIS CLASS A,Health Care,Equity
+TER,TERADYNE INC,Information Technology,Equity
+RMD,RESMED,Health Care,Equity
+SUNB,SUNBELT RENTALS HOLDINGS INC,Industrials,Equity
+IRM,IRON MOUNTAIN INC,Real Estate,Equity
+AXON,AXON ENTERPRISE,Industrials,Equity
+MTD,METTLER TOLEDO,Health Care,Equity
+MLM,MARTIN MARIETTA MATERIALS,Materials,Equity
+RKLB,ROCKET LAB CORP,Industrials,Equity
+PCG,PG&E,Utilities,Equity
+WTW,WILLIS TOWERS WATSON,Financials,Equity
+EXR,EXTRA SPACE STORAGE REIT,Real Estate,Equity
+IR,INGERSOLL RAND,Industrials,Equity
+ACGL,ARCH CAPITAL GROUP,Financials,Equity
+ALAB,ASTERA LABS,Information Technology,Equity
+WDAY,WORKDAY CLASS A,Information Technology,Equity
+ODFL,OLD DOMINION FREIGHT LINE INC,Industrials,Equity
+CNC,CENTENE CORP,Health Care,Equity
+DHI,D R HORTON,Consumer Discretionary,Equity
+LYV,LIVE NATION ENTERTAINMENT,Communication,Equity
+FLEX,FLEX LTD,Information Technology,Equity
+JBL,JABIL,Information Technology,Equity
+TDY,TELEDYNE TECHNOLOGIES,Information Technology,Equity
+FER,FERROVIAL NV,Industrials,Equity
+ZS,ZSCALER,Information Technology,Equity
+LH,LABCORP HOLDINGS,Health Care,Equity
+DG,DOLLAR GENERAL CORP,Consumer Staples,Equity
+AWK,AMERICAN WATER WORKS,Utilities,Equity
+ATI,ATI,Industrials,Equity
+DXCM,DEXCOM INC,Health Care,Equity
+DGX,QUEST DIAGNOSTICS INC,Health Care,Equity
+EME,EMCOR GROUP,Industrials,Equity
+AEE,AMEREN,Utilities,Equity
+CPAY,CORPAY,Financials,Equity
+HPQ,HP INC,Information Technology,Equity
+ADM,ARCHER DANIELS MIDLAND,Consumer Staples,Equity
+EQT,EQT,Energy,Equity
+STLD,STEEL DYNAMICS INC,Materials,Equity
+CPRT,COPART,Industrials,Equity
+CASY,CASEYS GENERAL STORES,Consumer Staples,Equity
+DTE,DTE ENERGY,Utilities,Equity
+VRSK,VERISK ANALYTICS,Industrials,Equity
+VLTO,VERALTO,Industrials,Equity
+NTRS,NORTHERN TRUST CORP,Financials,Equity
+RPRX,ROYALTY PHARMA PLC CLASS A,Health Care,Equity
+ATO,ATMOS ENERGY,Utilities,Equity
+MTB,M&T BANK,Financials,Equity
+VRSN,VERISIGN,Information Technology,Equity
+DLTR,DOLLAR TREE INC,Consumer Staples,Equity
+DRI,DARDEN RESTAURANTS,Consumer Discretionary,Equity
+QSR,RESTAURANTS BRANDS INTERNATIONAL,Consumer Discretionary,Equity
+OTIS,OTIS WORLDWIDE,Industrials,Equity
+CINF,CINCINNATI FINANCIAL,Financials,Equity
+CTSH,COGNIZANT TECHNOLOGY SOLUTIONS CLA,Information Technology,Equity
+HBAN,HUNTINGTON BANCSHARES INC,Financials,Equity
+RJF,RAYMOND JAMES,Financials,Equity
+CNP,CENTERPOINT ENERGY,Utilities,Equity
+EXPE,EXPEDIA GROUP,Consumer Discretionary,Equity
+ON,ON SEMICONDUCTOR CORP,Information Technology,Equity
+FISV,FISERV,Financials,Equity
+TWLO,TWILIO CLASS A,Information Technology,Equity
+EXPD,EXPEDITORS INTERNATIONAL OF WASHIN,Industrials,Equity
+ES,EVERSOURCE ENERGY,Utilities,Equity
+MSTR,STRATEGY INC CLASS A,Information Technology,Equity
+VICI,VICI PPTYS INC,Real Estate,Equity
+WST,WEST PHARMACEUTICAL SERVICES INC,Health Care,Equity
+PPG,PPG INDUSTRIES INC,Materials,Equity
+ARES,ARES MANAGEMENT CLASS A,Financials,Equity
+ULTA,ULTA BEAUTY INC,Consumer Discretionary,Equity
+LSCC,LATTICE SEMICONDUCTOR,Information Technology,Equity
+DOV,DOVER,Industrials,Equity
+CHD,CHURCH AND DWIGHT,Consumer Staples,Equity
+HAL,HALLIBURTON,Energy,Equity
+TPR,TAPESTRY,Consumer Discretionary,Equity
+EL,ESTEE LAUDER INC CLASS A,Consumer Staples,Equity
+FFIV,F5,Information Technology,Equity
+FE,FIRSTENERGY CORP,Utilities,Equity
+HSY,HERSHEY FOODS,Consumer Staples,Equity
+PPL,PPL CORP,Utilities,Equity
+OMC,OMNICOM GROUP INC,Communication,Equity
+EIX,EDISON INTERNATIONAL,Utilities,Equity
+STE,STERIS,Health Care,Equity
+THC,TENET HEALTHCARE CORP,Health Care,Equity
+FWONK,LIBERTY MEDIA SERIES C,Communication,Equity
+MDLN,MEDLINE CLASS A,Health Care,Equity
+FOXA,FOX CORP CLASS A,Communication,Equity
+FTI,TECHNIPFMC PLC,Energy,Equity
+CDW,CDW,Information Technology,Equity
+HUBB,HUBBELL,Industrials,Equity
+USFD,US FOODS HOLDING,Consumer Staples,Equity
+AER,AERCAP HOLDINGS,Industrials,Equity
+UTHR,UNITED THERAPEUTICS CORP,Health Care,Equity
+ZM,ZOOM COMMUNICATIONS CLASS A,Information Technology,Equity
+CPNG,COUPANG CLASS A,Consumer Discretionary,Equity
+CFG,CITIZENS FINANCIAL GROUP INC,Financials,Equity
+ALNY,ALNYLAM PHARMACEUTICALS,Health Care,Equity
+RBRK,RUBRIK CLASS A,Information Technology,Equity
+MKL,MARKEL GROUP,Financials,Equity
+ROIV,ROIVANT SCIENCES LTD,Health Care,Equity
+GH,GUARDANT HEALTH,Health Care,Equity
+XYL,XYLEM INC,Industrials,Equity
+BR,BROADRIDGE FINANCIAL SOLUTIONS,Industrials,Equity
+Q,QNITY ELECTRONICS,Information Technology,Equity
+VTRS,VIATRIS,Health Care,Equity
+CMS,CMS ENERGY,Utilities,Equity
+RGLD,ROYAL GOLD INC,Materials,Equity
+COIN,COINBASE GLOBAL CLASS A,Financials,Equity
+XPO,XPO,Industrials,Equity
+WWD,WOODWARD,Industrials,Equity
+NRG,NRG ENERGY,Utilities,Equity
+ENTG,ENTEGRIS INC,Information Technology,Equity
+MDB,MONGODB CLASS A,Information Technology,Equity
+BRO,BROWN & BROWN INC,Financials,Equity
+PTC,PTC,Information Technology,Equity
+RF,REGIONS FINANCIAL,Financials,Equity
+KHC,KRAFT HEINZ,Consumer Staples,Equity
+RS,RELIANCE STEEL & ALUMINUM,Materials,Equity
+PHM,PULTEGROUP,Consumer Discretionary,Equity
+NI,NISOURCE,Utilities,Equity
+SN,SHARKNINJA,Consumer Discretionary,Equity
+PFG,PRINCIPAL FINANCIAL GROUP INC,Financials,Equity
+ITT,ITT INC,Industrials,Equity
+ZBH,ZIMMER BIOMET HOLDINGS,Health Care,Equity
+DD,DUPONT DE NEMOURS,Industrials,Equity
+SBAC,SBA COMMUNICATIONS REIT CORP CLASS,Real Estate,Equity
+EFX,EQUIFAX,Industrials,Equity
+WSM,WILLIAMS SONOMA,Consumer Discretionary,Equity
+SW,SMURFIT WESTROCK PLC,Materials,Equity
+TROW,T ROWE PRICE GROUP,Financials,Equity
+TEAM,ATLASSIAN CORP CLASS A,Information Technology,Equity
+IFF,INTERNATIONAL FLAVORS & FRAGRANCES,Materials,Equity
+FTAI,FTAI AVIATION,Industrials,Equity
+LUV,SOUTHWEST AIRLINES,Industrials,Equity
+SYF,SYNCHRONY FINANCIAL,Financials,Equity
+PKG,PACKAGING CORP OF AMERICA,Materials,Equity
+GPN,GLOBAL PAYMENTS INC,Financials,Equity
+STZ,CONSTELLATION BRANDS CLASS A,Consumer Staples,Equity
+LPLA,LPL FINANCIAL HOLDINGS,Financials,Equity
+NVT,NVENT ELECTRIC PLC,Industrials,Equity
+FTV,FORTIVE,Industrials,Equity
+AFRM,AFFIRM HOLDINGS CLASS A,Financials,Equity
+U,UNITY SOFTWARE,Information Technology,Equity
+TLN,TALEN ENERGY,Utilities,Equity
+TSCO,TRACTOR SUPPLY,Consumer Discretionary,Equity
+EVRG,EVERGY,Utilities,Equity
+HEI A,HEICO CLASS A,Industrials,Equity
+SNX,TD SYNNEX,Information Technology,Equity
+INCY,INCYTE CORP,Health Care,Equity
+EXE,EXPAND ENERGY,Energy,Equity
+BAM,BROOKFIELD ASSET MANAGEMENT VOTING,Financials,Equity
+DOW,DOW,Materials,Equity
+AMCR,AMCOR PLC,Materials,Equity
+CW,CURTISS WRIGHT,Industrials,Equity
+LNT,ALLIANT ENERGY CORP,Utilities,Equity
+ESS,ESSEX PROPERTY TRUST REIT INC,Real Estate,Equity
+BBY,BEST BUY INC,Consumer Discretionary,Equity
+SNA,SNAP ON INC,Industrials,Equity
+CRWV,COREWEAVE CLASS A,Information Technology,Equity
+L,LOEWS,Financials,Equity
+RVTY,REVVITY,Health Care,Equity
+SWKS,SKYWORKS SOLUTIONS,Information Technology,Equity
+GEN,GEN DIGITAL,Information Technology,Equity
+APG,API GROUP,Industrials,Equity
+TSN,TYSON FOODS INC CLASS A,Consumer Staples,Equity
+LDOS,LEIDOS HOLDINGS,Industrials,Equity
+MTSI,MACOM TECHNOLOGY SOLUTIONS,Information Technology,Equity
+NDSN,NORDSON,Industrials,Equity
+J,JACOBS SOLUTIONS,Industrials,Equity
+IEX,IDEX,Industrials,Equity
+CRL,CHARLES RIVER LABORATORIES INTERNA,Health Care,Equity
+CHRW,CH ROBINSON WORLDWIDE,Industrials,Equity
+VIK,VIKING HOLDINGS LTD,Consumer Discretionary,Equity
+RBA,RB GLOBAL,Industrials,Equity
+BALL,BALL CORP,Materials,Equity
+RBC,RBC BEARINGS,Industrials,Equity
+PFGC,PERFORMANCE FOOD GROUP,Consumer Staples,Equity
+GIS,GENERAL MILLS INC,Consumer Staples,Equity
+SSNC,SS AND C TECHNOLOGIES HOLDINGS,Industrials,Equity
+CF,CF INDUSTRIES HOLDINGS INC,Materials,Equity
+AKAM,AKAMAI TECHNOLOGIES,Information Technology,Equity
+JBHT,JB HUNT TRANSPORT SERVICES,Industrials,Equity
+SOFI,SOFI TECHNOLOGIES,Financials,Equity
+TOST,TOAST CLASS A,Financials,Equity
+KEY,KEYCORP,Financials,Equity
+INVH,INVITATION HOMES,Real Estate,Equity
+NBIX,NEUROCRINE BIOSCIENCES,Health Care,Equity
+TYL,TYLER TECHNOLOGIES,Information Technology,Equity
+GPC,GENUINE PARTS,Consumer Discretionary,Equity
+KIM,KIMCO REALTY REIT CORP,Real Estate,Equity
+WRB,WR BERKLEY,Financials,Equity
+TPL,TEXAS PACIFIC LAND,Energy,Equity
+HST,HOST HOTELS & RESORTS REIT,Real Estate,Equity
+CRDO,CREDO TECHNOLOGY GROUP HOLDING LTD,Information Technology,Equity
+RGA,REINSURANCE GROUP OF AMERICA,Financials,Equity
+PR,PERMIAN RESOURCES CLASS A,Energy,Equity
+OVV,OVINTIV,Energy,Equity
+JLL,JONES LANG LASALLE,Real Estate,Equity
+EXEL,EXELIXIS,Health Care,Equity
+ARMK,ARAMARK,Consumer Discretionary,Equity
+CRS,CARPENTER TECHNOLOGY,Industrials,Equity
+GKOS,GLAUKOS CORP,Health Care,Equity
+IP,INTERNATIONAL PAPER,Materials,Equity
+CACI,CACI INTERNATIONAL INC CLASS A,Industrials,Equity
+RDDT,REDDIT CLASS A,Communication,Equity
+SMCI,SUPER MICRO COMPUTER INC,Information Technology,Equity
+WCC,WESCO INTERNATIONAL,Industrials,Equity
+CSL,CARLISLE COMPANIES,Industrials,Equity
+FCNCA,FIRST CITIZENS BANCSHARES CLASS A,Financials,Equity
+ZBRA,ZEBRA TECHNOLOGIES CLASS A,Information Technology,Equity
+EWBC,EAST WEST BANCORP,Financials,Equity
+ALLE,ALLEGION PLC,Industrials,Equity
+SWK,STANLEY BLACK & DECKER,Industrials,Equity
+DT,DYNATRACE INC,Information Technology,Equity
+BBIO,BRIDGEBIO PHARMA,Health Care,Equity
+OHI,OMEGA HEALTHCARE INVESTORS REIT,Real Estate,Equity
+FSLR,FIRST SOLAR,Information Technology,Equity
+WPC,W. P. CAREY REIT,Real Estate,Equity
+DOCU,DOCUSIGN,Information Technology,Equity
+HAS,HASBRO INC,Consumer Discretionary,Equity
+RKT,ROCKET COMPANIES INC CLASS A,Financials,Equity
+MAS,MASCO,Industrials,Equity
+HEI,HEICO,Industrials,Equity
+IOT,SAMSARA CLASS A,Information Technology,Equity
+APA,APA,Energy,Equity
+EG,EVEREST GROUP,Financials,Equity
+JAZZ,JAZZ PHARMACEUTICALS PLC,Health Care,Equity
+CHTR,CHARTER COMMUNICATIONS CLASS A,Communication,Equity
+FDXF,FEDEX FREIGHT HOLDING COMPANY INC,Industrials,Equity
+SUI,SUN COMMUNITIES REIT,Real Estate,Equity
+MEDP,MEDPACE HOLDINGS,Health Care,Equity
+CLH,CLEAN HARBORS INC,Industrials,Equity
+DOC,HEALTHPEAK PROPERTIES INC,Real Estate,Equity
+NLY,ANNALY CAPITAL MANAGEMENT REIT,Financials,Equity
+MAA,MID AMERICA APARTMENT COMMUNITIES,Real Estate,Equity
+ECHO,ECHOSTAR CLASS A,Communication,Equity
+TW,TRADEWEB MARKETS INC CLASS A,Financials,Equity
+AHR,AMERICAN HEALTHCARE REIT,Real Estate,Equity
+AIZ,ASSURANT,Financials,Equity
+GNRC,GENERAC HOLDINGS,Industrials,Equity
+WY,WEYERHAEUSER REIT,Real Estate,Equity
+RL,RALPH LAUREN CLASS A,Consumer Discretionary,Equity
+TXT,TEXTRON INC,Industrials,Equity
+ASND,ASCENDIS PHARMA,Health Care,Equity
+LECO,LINCOLN ELECTRIC HOLDINGS,Industrials,Equity
+TRU,TRANSUNION,Industrials,Equity
+BAX,BAXTER INTERNATIONAL,Health Care,Equity
+TKO,TKO GROUP HOLDINGS INC CLASS A,Communication,Equity
+EQH,EQUITABLE HOLDINGS,Financials,Equity
+TRMB,TRIMBLE INC,Information Technology,Equity
+SCCO,SOUTHERN COPPER CORP,Materials,Equity
+SJM,JM SMUCKER,Consumer Staples,Equity
+WTRG,ESSENTIAL UTILITIES INC,Utilities,Equity
+AVY,AVERY DENNISON CORP,Materials,Equity
+FICO,FAIR ISAAC,Information Technology,Equity
+REG,REGENCY CENTERS REIT CORP,Real Estate,Equity
+ELAN,ELANCO ANIMAL HEALTH,Health Care,Equity
+CCK,CROWN HOLDINGS INC,Materials,Equity
+BURL,BURLINGTON STORES,Consumer Discretionary,Equity
+SGI,SOMNIGROUP INTERNATIONAL,Consumer Discretionary,Equity
+LAMR,LAMAR ADVERTISING COMPANY  CLAS,Real Estate,Equity
+MOD,MODINE MANUFACTURING,Industrials,Equity
+MANH,MANHATTAN ASSOCIATES,Information Technology,Equity
+SOLV,SOLVENTUM,Health Care,Equity
+RPM,RPM INTERNATIONAL,Materials,Equity
+CSGP,COSTAR GROUP,Real Estate,Equity
+DTM,DT MIDSTREAM,Energy,Equity
+NTNX,NUTANIX CLASS A,Information Technology,Equity
+GFL,GFL ENVIRONMENTAL SUBORDINATE VOTI,Industrials,Equity
+COKE,COCA COLA CONSOLIDATED,Consumer Staples,Equity
+RNR,RENAISSANCERE HOLDING,Financials,Equity
+BWXT,BWX TECHNOLOGIES,Industrials,Equity
+IONQ,IONQ,Information Technology,Equity
+SITM,SITIME,Information Technology,Equity
+FIS,FIDELITY NATIONAL INFORMATION SERV,Financials,Equity
+CLX,CLOROX,Consumer Staples,Equity
+RIVN,RIVIAN AUTOMOTIVE CLASS A,Consumer Discretionary,Equity
+BAH,BOOZ ALLEN HAMILTON HOLDING CLASS,Industrials,Equity
+HII,HUNTINGTON INGALLS INDUSTRIES,Industrials,Equity
+PNFP,PINNACLE FINANCIAL PARTNERS,Financials,Equity
+MKSI,MKS,Information Technology,Equity
+DPZ,DOMINOS PIZZA,Consumer Discretionary,Equity
+GDDY,GODADDY CLASS A,Information Technology,Equity
+FROG,JFROG,Information Technology,Equity
+UDR,UDR REIT,Real Estate,Equity
+FN,FABRINET,Information Technology,Equity
+CDE,COEUR MINING,Materials,Equity
+DINO,HF SINCLAIR,Energy,Equity
+PEN,PENUMBRA,Health Care,Equity
+UNM,UNUM,Financials,Equity
+MKC,MCCORMICK & CO NON-VOTING,Consumer Staples,Equity
+NVR,NVR,Consumer Discretionary,Equity
+EHC,ENCOMPASS HEALTH,Health Care,Equity
+ELS,EQUITY LIFESTYLE PROPERTIES REIT,Real Estate,Equity
+LYB,LYONDELLBASELL INDUSTRIES CLASS A,Materials,Equity
+BMRN,BIOMARIN PHARMACEUTICAL,Health Care,Equity
+BJ,BJS WHOLESALE CLUB HOLDINGS,Consumer Staples,Equity
+MTZ,MASTEC,Industrials,Equity
+TOL,TOLL BROTHERS,Consumer Discretionary,Equity
+MOH,MOLINA HEALTHCARE,Health Care,Equity
+KYMR,KYMERA THERAPEUTICS,Health Care,Equity
+PNW,PINNACLE WEST,Utilities,Equity
+SOLS,SOLSTICE ADVANCED MATERIALS INC,Materials,Equity
+RRX,REGAL REXNORD,Industrials,Equity
+HALO,HALOZYME THERAPEUTICS,Health Care,Equity
+S,SENTINELONE INC CLASS A,Information Technology,Equity
+TXRH,TEXAS ROADHOUSE,Consumer Discretionary,Equity
+ENSG,ENSIGN GROUP,Health Care,Equity
+BG,BUNGE GLOBAL SA,Consumer Staples,Equity
+GGG,GRACO,Industrials,Equity
+CR,CRANE,Industrials,Equity
+RRC,RANGE RESOURCES,Energy,Equity
+ROL,ROLLINS INC,Industrials,Equity
+AMH,AMERICAN HOMES  RENT REIT CLASS A,Real Estate,Equity
+NXT,NEXTPOWER INC,Industrials,Equity
+COO,COOPER,Health Care,Equity
+MLI,MUELLER INDUSTRIES,Industrials,Equity
+NYT,NEW YORK TIMES CLASS A,Communication,Equity
+BTSG,BRIGHTSPRING HEALTH SERVICES INC,Health Care,Equity
+LII,LENNOX INTERNATIONAL,Industrials,Equity
+JKHY,JACK HENRY AND ASSOCIATES INC,Financials,Equity
+GWRE,GUIDEWIRE SOFTWARE,Information Technology,Equity
+FDS,FACTSET RESEARCH SYSTEMS,Financials,Equity
+RGEN,REPLIGEN,Health Care,Equity
+LEN,LENNAR A CLASS A,Consumer Discretionary,Equity
+AIT,APPLIED INDUSTRIAL TECHNOLOGIES IN,Industrials,Equity
+FLS,FLOWSERVE,Industrials,Equity
+FNF,FIDELITY NATIONAL FINANCIAL INC,Financials,Equity
+GL,GLOBE LIFE,Financials,Equity
+EGP,EASTGROUP PROPERTIES REIT,Real Estate,Equity
+GLPI,GAMING AND LEISURE PROPERTIES REIT,Real Estate,Equity
+IT,GARTNER,Information Technology,Equity
+PNR,PENTAIR,Industrials,Equity
+W,WAYFAIR CLASS A,Consumer Discretionary,Equity
+OGE,OGE ENERGY CORP,Utilities,Equity
+ACM,AECOM,Industrials,Equity
+FLUT,FLUTTER ENTERTAINMENT PLC,Consumer Discretionary,Equity
+R,RYDER SYSTEM,Industrials,Equity
+CNH,CNH INDUSTRIAL N.V.,Industrials,Equity
+SMTC,SEMTECH,Information Technology,Equity
+DCI,DONALDSON INC,Industrials,Equity
+NXPI,NXP SEMICONDUCTORS NV,Information Technology,Equity
+ALSN,ALLISON TRANSMISSION HOLDINGS,Industrials,Equity
+QXO,QXO,Industrials,Equity
+WSO,WATSCO,Industrials,Equity
+RMBS,RAMBUS,Information Technology,Equity
+ALLY,ALLY FINANCIAL INC,Financials,Equity
+IVZ,INVESCO LTD,Financials,Equity
+GME,GAMESTOP CLASS A,Consumer Discretionary,Equity
+PINS,PINTEREST INC CLASS A,Communication,Equity
+OC,OWENS CORNING,Industrials,Equity
+QGEN,QIAGEN,Health Care,Equity
+BXP,BXP,Real Estate,Equity
+CPT,CAMDEN PROPERTY TRUST REIT,Real Estate,Equity
+DECK,DECKERS OUTDOOR,Consumer Discretionary,Equity
+CUBE,CUBESMART REIT,Real Estate,Equity
+AR,ANTERO RESOURCES,Energy,Equity
+BWA,BORGWARNER,Consumer Discretionary,Equity
+SEIC,SEI INVESTMENTS,Financials,Equity
+AGNC,AGNC INVESTMENT REIT,Financials,Equity
+ALGN,ALIGN TECHNOLOGY,Health Care,Equity
+LFUS,LITTELFUSE,Information Technology,Equity
+HZN,BRIGHT HORIZON ENERGY CORP,Utilities,Equity
+SCI,SERVICE,Consumer Discretionary,Equity
+MTCH,MATCH GROUP INC,Communication,Equity
+EVR,EVERCORE CLASS A,Financials,Equity
+PODD,INSULET,Health Care,Equity
+AFG,AMERICAN FINANCIAL GROUP,Financials,Equity
+CG,CARLYLE GROUP INC,Financials,Equity
+FHN,FIRST HORIZON,Financials,Equity
+NWSA,NEWS CLASS A,Communication,Equity
+UHS,UNIVERSAL HEALTH SERVICES CLASS B,Health Care,Equity
+FRT,FEDERAL REALTY INVESTMENT TRUST RE,Real Estate,Equity
+AMG,AFFILIATED MANAGERS GROUP INC,Financials,Equity
+ALB,ALBEMARLE,Materials,Equity
+SF,STIFEL FINANCIAL,Financials,Equity
+AYI,ACUITY,Industrials,Equity
+WTS,WATTS WATER TECHNOLOGIES CLASS A,Industrials,Equity
+AA,ALCOA CORP,Materials,Equity
+PAYC,PAYCOM SOFTWARE,Industrials,Equity
+BRX,BRIXMOR PROPERTY GROUP REIT INC,Real Estate,Equity
+KNX,KNIGHT-SWIFT TRANSPORTATION HOLDIN,Industrials,Equity
+ADC,AGREE REALTY REIT,Real Estate,Equity
+FOX,FOX CORP CLASS B,Communication,Equity
+MOG A,MOOG INC CLASS A,Industrials,Equity
+PCOR,PROCORE TECHNOLOGIES,Information Technology,Equity
+LULU,LULULEMON ATHLETICA,Consumer Discretionary,Equity
+FIVE,FIVE BELOW INC,Consumer Discretionary,Equity
+CART,MAPLEBEAR,Consumer Staples,Equity
+AVTR,AVANTOR,Health Care,Equity
+ORI,OLD REPUBLIC INTERNATIONAL,Financials,Equity
+ARW,ARROW ELECTRONICS INC,Information Technology,Equity
+SANM,SANMINA,Information Technology,Equity
+CHYM,CHIME FINANCIAL CLASS A,Financials,Equity
+RAL,RALLIANT,Information Technology,Equity
+STRL,STERLING INFRASTRUCTURE,Industrials,Equity
+WTFC,WINTRUST FINANCIAL,Financials,Equity
+TTEK,TETRA TECH,Industrials,Equity
+GMED,GLOBUS MEDICAL CLASS A,Health Care,Equity
+ATR,APTARGROUP INC,Materials,Equity
+AEIS,ADVANCED ENERGY INDUSTRIES,Information Technology,Equity
+SAIA,SAIA,Industrials,Equity
+CRCL,CIRCLE INTERNET GROUP INC CLASS A,Financials,Equity
+TTC,TORO,Industrials,Equity
+OSK,OSHKOSH CORP,Industrials,Equity
+KNSL,KINSALE CAPITAL GROUP INC,Financials,Equity
+LVS,LAS VEGAS SANDS,Consumer Discretionary,Equity
+GTLB,GITLAB CLASS A,Information Technology,Equity
+AXTA,AXALTA COATING SYSTEMS,Materials,Equity
+NCLH,NORWEGIAN CRUISE LINE HOLDINGS,Consumer Discretionary,Equity
+KMX,CARMAX INC,Consumer Discretionary,Equity
+SSB,SOUTHSTATE BANK CORP,Financials,Equity
+BMNR,BITMINE IMMERSION TECHNOLOGIES,Information Technology,Equity
+CRBG,COREBRIDGE FINANCIAL INC,Financials,Equity
+VIAV,VIAVI SOLUTIONS,Information Technology,Equity
+HSIC,HENRY SCHEIN,Health Care,Equity
+ONTO,ONTO INNOVATION,Information Technology,Equity
+MDGL,MADRIGAL PHARMACEUTICALS,Health Care,Equity
+CGNX,COGNEX,Information Technology,Equity
+DKS,DICKS SPORTING,Consumer Discretionary,Equity
+BEN,FRANKLIN TEMPLETON,Financials,Equity
+DOCN,DIGITALOCEAN HOLDINGS,Information Technology,Equity
+IDA,IDACORP,Utilities,Equity
+MUSA,MURPHY USA,Consumer Discretionary,Equity
+TIGO,MILLICOM INTERNATIONAL CELLULAR,Communication,Equity
+VOYA,VOYA FINANCIAL,Financials,Equity
+PRI,PRIMERICA,Financials,Equity
+DKNG,DRAFTKINGS CLASS A,Consumer Discretionary,Equity
+AAL,AMERICAN AIRLINES GROUP,Industrials,Equity
+WMS,ADVANCED DRAINAGE SYSTEMS,Industrials,Equity
+SGAFT,CASH COLLATERAL USD SGAFT,Cash and/or Derivatives,Cash Collateral and Margins
+BPOP,POPULAR,Financials,Equity
+NNN,NNN REIT,Real Estate,Equity
+REXR,REXFORD INDUSTRIAL REALTY REIT,Real Estate,Equity
+NTSK,NETSKOPE CLASS A,Information Technology,Equity
+CLF,CLEVELAND CLIFFS INC,Materials,Equity
+FR,FIRST INDUSTRIAL REALTY TRUST,Real Estate,Equity
+HUBS,HUBSPOT,Information Technology,Equity
+ZION,ZIONS BANCORPORATION,Financials,Equity
+TWST,TWIST BIOSCIENCE,Health Care,Equity
+EPAM,EPAM SYSTEMS INC,Information Technology,Equity
+CORT,CORCEPT THERAPEUTICS,Health Care,Equity
+APTV,APTIV PLC,Consumer Discretionary,Equity
+PCTY,PAYLOCITY HOLDING CORP,Industrials,Equity
+MBGL,MOBILITY GLOBAL INC,Industrials,Equity
+TPG,TPG INC CLASS A,Financials,Equity
+THG,HANOVER INSURANCE GROUP,Financials,Equity
+VSAT,VIASAT INC,Information Technology,Equity
+VNOM,VIPER ENERGY INC CLASS A,Energy,Equity
+VMI,VALMONT INDS,Industrials,Equity
+SSD,SIMPSON MANUFACTURING,Industrials,Equity
+AM,ANTERO MIDSTREAM,Energy,Equity
+HL,HECLA MINING,Materials,Equity
+AWI,ARMSTRONG WORLD INDUSTRIES,Industrials,Equity
+CFR,CULLEN FROST BANKERS INC,Financials,Equity
+DAR,DARLING INGREDIENTS,Consumer Staples,Equity
+SPXC,SPX TECHNOLOGIES INC,Industrials,Equity
+AXS,AXIS CAPITAL HOLDINGS,Financials,Equity
+MOS,MOSAIC,Materials,Equity
+PB,PROSPERITY BANCSHARES,Financials,Equity
+ESTC,ELASTIC,Information Technology,Equity
+ESI,ELEMENT SOLUTIONS INC,Materials,Equity
+TKR,TIMKEN,Industrials,Equity
+CNM,CORE & MAIN INC CLASS A,Industrials,Equity
+TEM,TEMPUS AI CLASS A,Health Care,Equity
+H,HYATT HOTELS CORP CLASS A,Consumer Discretionary,Equity
+ASTS,AST SPACEMOBILE CLASS A,Communication,Equity
+STAG,STAG INDUSTRIAL REIT,Real Estate,Equity
+UMBF,UMB FINANCIAL,Financials,Equity
+POOL,POOL,Consumer Discretionary,Equity
+SARO,STANDARDAERO,Industrials,Equity
+TFX,TELEFLEX,Health Care,Equity
+TTMI,TTM TECHNOLOGIES INC,Information Technology,Equity
+HLI,HOULIHAN LOKEY CLASS A,Financials,Equity
+UGI,UGI,Utilities,Equity
+COLB,COLUMBIA BANKING SYSTEM INC,Financials,Equity
+HR,HEALTHCARE REALTY TRUST INC CLASS,Real Estate,Equity
+MSA,MSA SAFETY INC,Industrials,Equity
+KEX,KIRBY CORP,Industrials,Equity
+AOS,A O SMITH,Industrials,Equity
+NFG,NATIONAL FUEL GAS,Utilities,Equity
+CHRD,CHORD ENERGY,Energy,Equity
+JHX,JAMES HARDIE INDUSTRIES PLC,Materials,Equity
+G,GENPACT,Industrials,Equity
+EXLS,EXLSERVICE HOLDINGS,Industrials,Equity
+LTH,LIFE TIME GROUP HOLDINGS,Consumer Discretionary,Equity
+XP,XP CLASS A INC,Financials,Equity
+BRKR,BRUKER,Health Care,Equity
+GXO,GXO LOGISTICS,Industrials,Equity
+LNC,LINCOLN NATIONAL CORP,Financials,Equity
+LW,LAMB WESTON HOLDINGS,Consumer Staples,Equity
+VNO,VORNADO REALTY TRUST REIT,Real Estate,Equity
+EMN,EASTMAN CHEMICAL,Materials,Equity
+ARE,ALEXANDRIA REAL ESTATE EQUITIES RE,Real Estate,Equity
+MHK,MOHAWK INDUSTRIES,Consumer Discretionary,Equity
+OMF,ONEMAIN HOLDINGS,Financials,Equity
+DUOL,DUOLINGO CLASS A,Consumer Discretionary,Equity
+TTD,TRADE DESK CLASS A,Communication,Equity
+WAL,WESTERN ALLIANCE,Financials,Equity
+NOV,NOV,Energy,Equity
+BIO,BIO RAD LABORATORIES CLASS A,Health Care,Equity
+FORM,FORMFACTOR INC,Information Technology,Equity
+VFC,VF CORP,Consumer Discretionary,Equity
+ONON,ON HOLDING AG CLASS A,Consumer Discretionary,Equity
+OWL,BLUE OWL CAPITAL CLASS A,Financials,Equity
+CROX,CROCS,Consumer Discretionary,Equity
+CHDN,CHURCHILL DOWNS INC,Consumer Discretionary,Equity
+CHE,CHEMED,Health Care,Equity
+ULS,UL SOLUTIONS INC CLASS A,Industrials,Equity
+SAIC,SCIENCE APPLICATIONS INTERNATIONAL,Industrials,Equity
+WYNN,WYNN RESORTS,Consumer Discretionary,Equity
+KTOS,KRATOS DEFENSE AND SECURITY SOLUTI,Industrials,Equity
+ETSY,ETSY,Consumer Discretionary,Equity
+WFRD,WEATHERFORD INTERNATIONAL CORP,Energy,Equity
+AVT,AVNET,Information Technology,Equity
+MGM,MGM RESORTS INTERNATIONAL,Consumer Discretionary,Equity
+AXSM,AXSOME THERAPEUTICS,Health Care,Equity
+CAG,CONAGRA BRANDS,Consumer Staples,Equity
+LYFT,LYFT CLASS A,Industrials,Equity
+CBSH,COMMERCE BANCSHARES,Financials,Equity
+NXST,NEXSTAR MEDIA GROUP,Communication,Equity
+LAD,LITHIA MOTORS CLASS A,Consumer Discretionary,Equity
+HXL,HEXCEL,Industrials,Equity
+VNT,VONTIER,Information Technology,Equity
+FAH7,S&P MID 400 EMINI MAR 27,Cash and/or Derivatives,Futures
+AAON,AAON INC,Industrials,Equity
+ARWR,ARROWHEAD PHARMACEUTICALS,Health Care,Equity
+MP,MP MATERIALS CLASS A,Materials,Equity
+BSY,BENTLEY SYSTEMS CLASS B,Information Technology,Equity
+FAF,FIRST AMERICAN FINANCIAL CORP,Financials,Equity
+CHWY,CHEWY CLASS A,Consumer Discretionary,Equity
+VSNT,VERSANT MEDIA GROUP INC CLASS A,Communication,Equity
+CZR,CAESARS ENTERTAINMENT INC,Consumer Discretionary,Equity
+PRMB,PRIMO BRANDS CLASS A,Consumer Staples,Equity
+HRB,H&R BLOCK INC,Consumer Discretionary,Equity
+MIDD,MIDDLEBY,Industrials,Equity
+ADT,ADT INC,Consumer Discretionary,Equity
+FCN,FTI CONSULTING INC,Industrials,Equity
+TAP,MOLSON COORS BREWING  CLASS B,Consumer Staples,Equity
+GTES,GATES INDUSTRIAL PLC,Industrials,Equity
+INGR,INGREDION,Consumer Staples,Equity
+AGCO,AGCO,Industrials,Equity
+OLLI,OLLIES BARGAIN OUTLET HOLDINGS,Consumer Discretionary,Equity
+WEX,WEX INC,Financials,Equity
+SIRI,SIRIUSXM HOLDINGS,Communication,Equity
+GFS,GLOBALFOUNDRIES,Information Technology,Equity
+MTG,MGIC INVESTMENT,Financials,Equity
+WH,WYNDHAM HOTELS RESORTS,Consumer Discretionary,Equity
+CAVA,CAVA GROUP,Consumer Discretionary,Equity
+CRUS,CIRRUS LOGIC INC,Information Technology,Equity
+RYN,RAYONIER REIT INC,Real Estate,Equity
+LLYVK,LIBERTY LIVE HOLDINGS INC SERIES C,Communication,Equity
+ST,SENSATA TECHNOLOGIES HOLDING PLC,Industrials,Equity
+DVA,DAVITA INC,Health Care,Equity
+FBIN,FORTUNE BRANDS INNOVATIONS,Industrials,Equity
+ELF,ELF BEAUTY,Consumer Staples,Equity
+FNB,FNB CORP,Financials,Equity
+JEF,JEFFERIES FINANCIAL GROUP INC,Financials,Equity
+CELH,CELSIUS HOLDINGS,Consumer Staples,Equity
+IREN,IREN,Information Technology,Equity
+CTVA,CORTEVA,Materials,Equity
+HRL,HORMEL FOODS CORP,Consumer Staples,Equity
+AVAV,AEROVIRONMENT,Industrials,Equity
+LEA,LEAR,Consumer Discretionary,Equity
+MSGK,MSG KNICKERBOCKERS CLASS A,Communication,Equity
+AUR,AURORA INNOVATION CLASS A,Information Technology,Equity
+RNG,RINGCENTRAL CLASS A,Information Technology,Equity
+EXP,EAGLE MATERIALS INC,Materials,Equity
+LSTR,LANDSTAR SYSTEM,Industrials,Equity
+MTDR,MATADOR RESOURCES,Energy,Equity
+SHC,SOTERA HEALTH COMPANY,Health Care,Equity
+DOX,AMDOCS,Information Technology,Equity
+DY,DYCOM INDUSTRIES INC,Industrials,Equity
+BLDR,BUILDERS FIRSTSOURCE,Industrials,Equity
+RLI,RLI CORP,Financials,Equity
+TREX,TREX,Industrials,Equity
+CE,CELANESE,Materials,Equity
+VVV,VALVOLINE,Consumer Discretionary,Equity
+RITM,RITHM CAPITAL,Financials,Equity
+MSM,MSC INDUSTRIAL CLASS A,Industrials,Equity
+POWL,POWELL INDUSTRIES INC,Industrials,Equity
+LKQ,LKQ CORP,Consumer Discretionary,Equity
+SITE,SITEONE LANDSCAPE SUPPLY INC,Industrials,Equity
+RYAN,RYAN SPECIALTY HOLDINGS CLASS A,Financials,Equity
+AS,AMER SPORTS INC,Consumer Discretionary,Equity
+UHAL B,U HAUL NON VOTING SERIES N,Industrials,Equity
+DBX,DROPBOX INC CLASS A,Information Technology,Equity
+BILL,BILL HOLDINGS,Information Technology,Equity
+CUZ,COUSINS PROPERTIES REIT INC,Real Estate,Equity
+SFM,SPROUTS FARMERS MARKET INC,Consumer Staples,Equity
+BEP,BROOKFIELD RENEWABLE PARTNERS CLAS,Other,Equity
+BC,BRUNSWICK CORP,Consumer Discretionary,Equity
+TNL,TRAVEL LEISURE,Consumer Discretionary,Equity
+FND,FLOOR DECOR HOLDINGS CLASS A,Consumer Discretionary,Equity
+APPF,APPFOLIO CLASS A,Information Technology,Equity
+WTM,WHITE MOUNTAINS INSURANCE GROUP,Financials,Equity
+M,MACYS,Consumer Discretionary,Equity
+COLD,AMERICOLD REALTY INC TRUST,Real Estate,Equity
+SON,SONOCO PRODUCTS,Materials,Equity
+GSAT,GLOBALSTAR VOTING,Communication,Equity
+JBS,JBS N V NV CLASS A,Consumer Staples,Equity
+FPS,FORGENT POWER SOLUTIONS CLASS A,Industrials,Equity
+MTN,VAIL RESORTS,Consumer Discretionary,Equity
+ESAB,ESAB,Industrials,Equity
+EPR,EPR PROPERTIES REIT,Real Estate,Equity
+LPX,LOUISIANA PACIFIC,Industrials,Equity
+VIRT,VIRTU FINANCIAL CLASS A,Financials,Equity
+KBR,KBR INC,Industrials,Equity
+IONS,IONIS PHARMACEUTICALS,Health Care,Equity
+OZK,BANK OZK,Financials,Equity
+ECG,EVERUS CONSTRUCTION GROUP,Industrials,Equity
+AN,AUTONATION,Consumer Discretionary,Equity
+GNTX,GENTEX,Consumer Discretionary,Equity
+ALK,ALASKA AIR GROUP INC,Industrials,Equity
+CCC,CCC INTELLIGENT SOLUTIONS HOLDINGS,Information Technology,Equity
+WING,WINGSTOP,Consumer Discretionary,Equity
+Z,ZILLOW GROUP CLASS C,Real Estate,Equity
+BROS,DUTCH BROS CLASS A,Consumer Discretionary,Equity
+OCTV,OCTAVE INTELLIGENCE PLC CLASS B,Information Technology,Equity
+NEU,NEWMARKET,Materials,Equity
+GAP,GAP,Consumer Discretionary,Equity
+PRIM,PRIMORIS SERVICES,Industrials,Equity
+ALGM,ALLEGRO MICROSYSTEMS INC,Information Technology,Equity
+BYD,BOYD GAMING,Consumer Discretionary,Equity
+CWEN,CLEARWAY ENERGY INC CLASS C,Utilities,Equity
+KRC,KILROY REALTY REIT,Real Estate,Equity
+PVH,PVH,Consumer Discretionary,Equity
+NVST,ENVISTA HOLDINGS,Health Care,Equity
+PLNT,PLANET FITNESS CLASS A,Consumer Discretionary,Equity
+STWD,STARWOOD PROPERTY TRUST REIT INC,Financials,Equity
+MDU,MDU RESOURCES GROUP,Utilities,Equity
+AMTM,AMENTUM HOLDINGS,Industrials,Equity
+WULF,TERAWULF,Information Technology,Equity
+PAG,PENSKE AUTOMOTIVE GROUP VOTING,Consumer Discretionary,Equity
+MORN,MORNINGSTAR,Financials,Equity
+FIGR,FIGURE TECHNOLOGY SOLUTIONS CLASS,Financials,Equity
+AMKR,AMKOR TECHNOLOGY INC,Information Technology,Equity
+BF B,BROWN FORMAN CLASS B,Consumer Staples,Equity
+PATH,UIPATH INC CLASS A,Information Technology,Equity
+CPB,CAMPBELL SOUP,Consumer Staples,Equity
+ACI,ALBERTSONS COMPANY CLASS A,Consumer Staples,Equity
+DOCS,DOXIMITY CLASS A,Health Care,Equity
+MRP,MILLROSE PROPERTIES INC CLASS A,Real Estate,Equity
+KD,KYNDRYL HOLDINGS,Information Technology,Equity
+FIG,FIGMA CLASS A,Information Technology,Equity
+NWS,NEWS CLASS B,Communication,Equity
+UI,UBIQUITI,Information Technology,Equity
+THO,THOR INDUSTRIES,Consumer Discretionary,Equity
+PL,PLANET LABS CLASS A,Industrials,Equity
+VKTX,VIKING THERAPEUTICS,Health Care,Equity
+JAN,JANUS LIVING INC CLASS A,Real Estate,Equity
+LOAR,LOAR HOLDINGS,Industrials,Equity
+FRHC,FREEDOM HOLDING,Financials,Equity
+CHH,CHOICE HOTELS INTERNATIONAL,Consumer Discretionary,Equity
+SLGN,SILGAN HOLDINGS,Materials,Equity
+MAT,MATTEL,Consumer Discretionary,Equity
+RHI,ROBERT HALF,Industrials,Equity
+VICR,VICOR,Industrials,Equity
+GPK,GRAPHIC PACKAGING HOLDING,Materials,Equity
+SMMT,SUMMIT THERAPEUTICS,Health Care,Equity
+DLB,DOLBY LABORATORIES CLASS A,Information Technology,Equity
+PSN,PARSONS CORP,Industrials,Equity
+OLED,UNIVERSAL DISPLAY CORP,Information Technology,Equity
+WSC,WILLSCOT HOLDINGS CLASS A,Industrials,Equity
+IESC,IES,Industrials,Equity
+LAZ,LAZARD,Financials,Equity
+PS,PERSHING SQUARE INC,Financials,Equity
+HAYW,HAYWARD HOLDINGS,Industrials,Equity
+APLD,APPLIED DIGITAL,Information Technology,Equity
+FRPT,FRESHPET,Consumer Staples,Equity
+OKLO,OKLO CLASS A,Utilities,Equity
+LOPE,GRAND CANYON EDUCATION,Consumer Discretionary,Equity
+DRS,LEONARDO DRS INC,Industrials,Equity
+ENPH,ENPHASE ENERGY,Information Technology,Equity
+AGO,ASSURED GUARANTY LTD,Financials,Equity
+FHB,FIRST HAWAIIAN,Financials,Equity
+SLM,SLM CORP,Financials,Equity
+HLNE,HAMILTON LANE CLASS A,Financials,Equity
+BBWI,BATH AND BODY WORKS,Consumer Discretionary,Equity
+FWONA,LIBERTY MEDIA SERIES A,Communication,Equity
+AUGO,AURA MINERALS INC,Materials,Equity
+POST,POST HOLDINGS,Consumer Staples,Equity
+CAR,AVIS BUDGET GROUP,Industrials,Equity
+AAOI,APPLIED OPTOELECTRONICS,Information Technology,Equity
+PEGA,PEGASYSTEMS,Information Technology,Equity
+FOUR,SHIFT4 PAYMENTS CLASS A,Financials,Equity
+KVYO,KLAVIYO SERIES A,Information Technology,Equity
+SYM,SYMBOTIC CLASS A,Industrials,Equity
+SMG,SCOTTS MIRACLE GRO,Materials,Equity
+SAIL,SAILPOINT,Information Technology,Equity
+CBC,CENTRAL BANCOMPANY CLASS A,Financials,Equity
+LB,LANDBRIDGE CLASS A,Real Estate,Equity
+PPLI,PEOPLE,Communication,Equity
+LLYVA,LIBERTY LIVE HOLDINGS INC SERIES A,Communication,Equity
+YETI,YETI HOLDINGS,Consumer Discretionary,Equity
+INGM,INGRAM MICRO HOLDING,Information Technology,Equity
+BOKF,BOK FINANCIAL CORP,Financials,Equity
+BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS,Consumer Discretionary,Equity
+HHH,HOWARD HUGHES HOLDINGS INC,Real Estate,Equity
+CACC,CREDIT ACCEPTANCE CORP,Financials,Equity
+CAI,CARIS LIFE SCIENCES,Health Care,Equity
+LBTYA,LIBERTY GLOBAL LTD CLASS A,Communication,Equity
+KRMN,KARMAN HOLDINGS INC,Industrials,Equity
+GLXY,GALAXY DIGITAL INC CLASS A,Financials,Equity
+BIRK,BIRKENSTOCK HOLDING PLC,Consumer Discretionary,Equity
+LINE,LINEAGE,Real Estate,Equity
+WLK,WESTLAKE CORP,Materials,Equity
+LBTYK,LIBERTY GLOBAL LTD CLASS C,Communication,Equity
+QNT,QUANTINUUM INC CLASS A,Information Technology,Equity
+BHF,BRIGHTHOUSE FINANCIAL,Financials,Equity
+INIO,INNIO N V NV,Industrials,Equity
+IPGP,IPG PHOTONICS CORP,Information Technology,Equity
+BF A,BROWN FORMAN CLASS A,Consumer Staples,Equity
+DDS,DILLARDS CLASS A,Consumer Discretionary,Equity
+COLM,COLUMBIA SPORTSWEAR,Consumer Discretionary,Equity
+SNDR,SCHNEIDER NATIONAL CLASS B,Industrials,Equity
+QS,QUANTUMSCAPE CLASS A,Consumer Discretionary,Equity
+REYN,REYNOLDS CONSUMER PRODUCTS INC,Consumer Staples,Equity
+PPC,PILGRIMS PRIDE CORP,Consumer Staples,Equity
+MWH,SOLV ENERGY CLASS A INC,Industrials,Equity
+ZG,ZILLOW GROUP CLASS A,Real Estate,Equity
+SEB,SEABOARD,Consumer Staples,Equity
+DPC,DPC HOLDINGS PLC,Industrials,Equity
+SFD,SMITHFIELD FOODS,Consumer Staples,Equity
+TFSL,TFS FINANCIAL CORP,Financials,Equity
+CNA,CNA FINANCIAL CORP,Financials,Equity
+NIQ,NIQ GLOBAL INTELLIGENCE PLC,Communication,Equity
+JMKE,JERSEY MIKES SUBS INC CLASS A,Consumer Discretionary,Equity
+ETD_USD,ETD USD BALANCE WITH R30382,Cash and/or Derivatives,Cash
+BLSH,BULLISH,Financials,Equity
+UHAL,U HAUL HOLDING,Industrials,Equity
+XE,X-ENERGY INC CLASS A,Industrials,Equity
+UWMC,UWM HOLDINGS CLASS A,Financials,Equity
+HOLX,HOLOGIC INC,Health Care,Equity
+LEN B,LENNAR CLASS B,Consumer Discretionary,Equity
+ETD_USD,ETD USD BALANCE WITH R93531,Cash and/or Derivatives,Cash
